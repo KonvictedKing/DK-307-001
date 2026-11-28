@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/videos/world/2023/04/03/soldiers-russia-ukraine-war-david-mckenzie-pkg-ovn-intl-ldn-vpx.cnn",
-    "https://www.cricinfo.com/ci/content/story/1561991.html?ex_cid=OTC-RSS",
-    "https://www.prothomalo.com/bangladesh/nppeg40iqb",
     "https://www.nytimes.com/2026/11/09/world/africa/senegal-migrant-boat-capsize-europe.html",
     "https://sports.yahoo.com/articles/horsepower-horseplay-individual-performances-highlight-041452190.html",
     "https://www.bbc.co.uk/bengali/live/cm0e0e2prn23t?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1564554.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/cqm2jzyrglkyo?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
-    "https://sports.yahoo.com/mens-college-basketball/articles/louisville-vs-creighton-preview-205222781.html"
+    "https://sports.yahoo.com/mens-college-basketball/articles/louisville-vs-creighton-preview-205222781.html",
+    "https://www.prothomalo.com/bangladesh/crime/wiu6nldst4",
+    "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/nfl/live-blog/12040/13572639/nfl-news-trades-injuries-and-rumours-latest-updates-and-highlights-from-2026-pre-season-regular-season-playoffs-and-super-bowl"
   ],
   "indices": {
-    "national": 2,
-    "international": 5,
-    "sports": 5
+    "national": 1,
+    "international": 1,
+    "sports": 0
   }
 }
