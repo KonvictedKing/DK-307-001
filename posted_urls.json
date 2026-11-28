@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/articles/cmg474vk6dyqo?at_medium=RSS&at_campaign=rss",
-    "https://www.nytimes.com/athletic/live-blogs/nba-news-scores-games-schedule-stats-live-updates/3O8C8RgzvHTs/",
-    "https://www.bbc.com/bengali/articles/cm0e0eqlvpg8o?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/videos/world/2023/04/03/soldiers-russia-ukraine-war-david-mckenzie-pkg-ovn-intl-ldn-vpx.cnn",
     "https://www.cricinfo.com/ci/content/story/1561991.html?ex_cid=OTC-RSS",
     "https://www.prothomalo.com/bangladesh/nppeg40iqb",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/manchester-united-vs-brentford-live-updates-premier-league-score-result/iUjPbZaihzgA/",
     "https://www.prothomalo.com/bangladesh/district/oxhmbhduj7",
     "https://www.nytimes.com/2026/11/28/world/middleeast/freed-from-a-notorious-syrian-prison-but-still-trapped-by-its-terror.html",
-    "https://www.cricinfo.com/ci/content/story/1564554.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1564554.html?ex_cid=OTC-RSS",
+    "https://www.bbc.com/bengali/articles/cqm2jzyrglkyo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+    "https://sports.yahoo.com/mens-college-basketball/articles/louisville-vs-creighton-preview-205222781.html"
   ],
   "indices": {
-    "national": 1,
-    "international": 3,
-    "sports": 3
+    "national": 2,
+    "international": 5,
+    "sports": 5
   }
 }
