@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.theguardian.com/environment/2026/nov/09/deadly-floods-iraq-thunderstorms-iran-portugal-japan-snow",
-    "https://www.skysports.com/nba/news/12040/13610478/nba-jimmy-butler-dresses-up-as-coach-and-says-pass-to-steph-as-golden-state-warriors-win-eighth-straight-match",
-    "https://www.prothomalo.com/video/bangladesh/c3bfrfcn9j",
     "https://www.aljazeera.com/news/2026/11/10/iran-lifts-2000km-limit-on-its-ballistic-missiles-what-that-means?traffic_source=rss",
     "https://www.nytimes.com/athletic/live-blogs/nfl-trade-deadline-2026-live-updates-news-grades-tracker/V6wZ6DTPEgzk/",
     "https://www.bbc.com/bengali/articles/c680z04rr8xlo?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/nfl/live-blog/12040/13572639/nfl-news-trades-injuries-and-rumours-latest-updates-and-highlights-from-2026-pre-season-regular-season-playoffs-and-super-bowl",
     "https://www.bbc.com/bengali/articles/c5x2wxv88vrpo?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/videos/world/2023/04/03/soldiers-russia-ukraine-war-david-mckenzie-pkg-ovn-intl-ldn-vpx.cnn",
-    "https://www.nytimes.com/athletic/live-blogs/college-football-week-13-live-scores-and-updates-latest-news-highlights-and-analysis-from-todays-games/X0o0sFh9Dfbv/"
+    "https://www.nytimes.com/athletic/live-blogs/college-football-week-13-live-scores-and-updates-latest-news-highlights-and-analysis-from-todays-games/X0o0sFh9Dfbv/",
+    "https://www.haal.fashion/celeb/look/h41l0r62tl",
+    "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+    "https://www.cricinfo.com/ci/content/story/1564588.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 2,
-    "international": 2,
-    "sports": 2
+    "national": 1,
+    "international": 3,
+    "sports": 3
   }
 }
