@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.theguardian.com/world/2026/nov/10/lewis-hamilton-egypt-rafah-crossing-gaza-aid-facilities",
-    "https://www.nytimes.com/athletic/7771160/2026/11/10/pat-murphy-nl-manager-of-the-year/",
-    "https://www.bbc.com/bengali/articles/cqx2v2dm12j4o?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/11/11/netanyahu-fights-to-stay-relevant-as-israels-opposition-closes-in?traffic_source=rss",
     "https://www.cricinfo.com/ci/content/story/1562157.html?ex_cid=OTC-RSS",
     "https://www.prothomalo.com/world/india/zv8pe2zx25",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/nfl-week-12-scores-live-updates-schedule-injuries-highlights/rw6BSmYeWNgz/",
     "https://www.prothomalo.com/world/pkhbucfrb6",
     "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
-    "https://www.cricinfo.com/ci/content/story/1564696.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1564696.html?ex_cid=OTC-RSS",
+    "https://www.bbc.com/bengali/articles/cm8x0rxygqy0o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss",
+    "https://sports.yahoo.com/nfl/articles/nfl-world-reacts-falcons-28-015108722.html"
   ],
   "indices": {
-    "national": 1,
-    "international": 3,
-    "sports": 3
+    "national": 2,
+    "international": 5,
+    "sports": 5
   }
 }
