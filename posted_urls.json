@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/articles/c3rryrryk59zo?at_medium=RSS&at_campaign=rss",
-    "https://sports.yahoo.com/articles/ni-draw-strong-club-form-081949699.html",
-    "https://www.bbc.co.uk/bengali/live/cv0l380l2542t?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/2023/04/02/europe/french-minister-playboy-cover-intl/index.html",
     "https://www.skysports.com/darts/news/12040/13611224/premier-league-darts-pdcs-matt-porter-backs-solid-format-but-hints-at-fresh-concepts-as-ross-smith-enters-the-conversation",
     "https://www.prothomalo.com/world/usa/1pq1swsg8u",
@@ -349,11 +346,14 @@
     "https://sports.yahoo.com/nfl/articles/nfl-world-reacts-falcons-28-015108722.html",
     "https://www.prothomalo.com/photo/bangladesh/f9ta0mc2ko",
     "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/tennis/news/12040/13618156/davis-cup-tennis-carlos-alcaraz-and-spain-defeated-by-lorenzo-musetti-and-italy-in-front-of-joyous-bologna-supporters"
+    "https://www.skysports.com/tennis/news/12040/13618156/davis-cup-tennis-carlos-alcaraz-and-spain-defeated-by-lorenzo-musetti-and-italy-in-front-of-joyous-bologna-supporters",
+    "https://www.bbc.co.uk/bengali/live/cjkgk42e37rlt?at_medium=RSS&at_campaign=rss",
+    "https://www.cnn.com/2023/04/03/business/hsbc-spin-off-hk-shareholder-meeting-intl-hnk/index.html",
+    "https://www.nytimes.com/athletic/live-blogs/premier-league-news-reaction-live-updates/ytCQctSTNYl6/"
   ],
   "indices": {
-    "national": 1,
-    "international": 1,
-    "sports": 0
+    "national": 2,
+    "international": 2,
+    "sports": 2
   }
 }
