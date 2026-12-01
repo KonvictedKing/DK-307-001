@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/news/2026/11/12/amnesty-says-un-south-sudan-officials-failed-to-prevent-village-massacre?traffic_source=rss",
-    "https://sports.yahoo.com/mlb/article/mlb-awards-2026-yordan-alvarez-and-pete-crow-armstrong-take-home-all-mlb-honors-hank-aaron-awards-and-more-041501292.html",
-    "https://www.bbc.com/bengali/articles/c6jredlv5v3jo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cr1ewpd95d21o?at_medium=RSS&at_campaign=rss",
     "https://www.skysports.com/football/news/12040/13606476/pierre-sage-crystal-palace-sack-manager-with-club-bottom-of-premier-league-table-after-10-matches",
     "https://www.prothomalo.com/video/bangladesh/50kok7mstj",
@@ -349,11 +346,14 @@
     "https://sports.yahoo.com/nba/articles/joe-freeman-3-takeaways-trail-023831263.html",
     "https://www.prothomalo.com/bangladesh/crime/5i6e6dwm47",
     "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/football/live-blog/12040/13210475/west-ham-latest-news"
+    "https://www.skysports.com/football/live-blog/12040/13210475/west-ham-latest-news",
+    "https://www.bbc.co.uk/bengali/live/c3j4r1rwpkrwt?at_medium=RSS&at_campaign=rss",
+    "https://www.cnn.com/2023/04/02/europe/french-minister-playboy-cover-intl/index.html",
+    "https://www.nytimes.com/athletic/live-blogs/mlb-lockout-live-updates-free-agency-signings-deadline/cEfiHF9QtKlL/"
   ],
   "indices": {
-    "national": 1,
-    "international": 1,
-    "sports": 0
+    "national": 2,
+    "international": 2,
+    "sports": 2
   }
 }
