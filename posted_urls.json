@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.theguardian.com/news/2026/nov/11/harvard-skulls-repatriated-brazil",
-    "https://www.cricinfo.com/ci/content/story/1562264.html?ex_cid=OTC-RSS",
-    "https://www.prothomalo.com/world/middle-east/zsnidjd7b2",
     "https://www.aljazeera.com/news/2026/11/12/amnesty-says-un-south-sudan-officials-failed-to-prevent-village-massacre?traffic_source=rss",
     "https://sports.yahoo.com/mlb/article/mlb-awards-2026-yordan-alvarez-and-pete-crow-armstrong-take-home-all-mlb-honors-hank-aaron-awards-and-more-041501292.html",
     "https://www.bbc.com/bengali/articles/c6jredlv5v3jo?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1564766.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/cmlydk32l7ylo?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/12/1/lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister?traffic_source=rss",
-    "https://sports.yahoo.com/nba/articles/joe-freeman-3-takeaways-trail-023831263.html"
+    "https://sports.yahoo.com/nba/articles/joe-freeman-3-takeaways-trail-023831263.html",
+    "https://www.prothomalo.com/bangladesh/crime/5i6e6dwm47",
+    "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/football/live-blog/12040/13210475/west-ham-latest-news"
   ],
   "indices": {
-    "national": 2,
-    "international": 5,
-    "sports": 5
+    "national": 1,
+    "international": 1,
+    "sports": 0
   }
 }
