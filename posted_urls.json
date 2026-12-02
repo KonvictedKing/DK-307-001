@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/videos/world/2023/04/03/finland-prime-minister-sanna-marin-concedes-election-right-wing-party-wins-ovn-intl-ldn-vpx.cnn",
-    "https://www.nytimes.com/athletic/live-blogs/manchester-united-carrick-sacked-live-updates-pochettino/sMKxjJsvUDPM/",
-    "https://www.bbc.co.uk/bengali/live/cwgklyvj7nrmt?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/11/12/world/europe/russia-ukraine-witkoff-kushner.html",
     "https://www.cricinfo.com/ci/content/story/1562408.html?ex_cid=OTC-RSS",
     "https://www.prothomalo.com/bangladesh/floldyj1kk",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/mlb-lockout-live-updates-free-agency-signings-deadline/cEfiHF9QtKlL/",
     "https://www.prothomalo.com/world/middle-east/5kwulemtga",
     "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
-    "https://www.cricinfo.com/ci/content/story/1565313.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1565313.html?ex_cid=OTC-RSS",
+    "https://www.bbc.com/bengali/articles/cqvg2r3vxy3eo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
+    "https://sports.yahoo.com/nfl/articles/jerry-jones-commits-brian-schottenheimer-164523323.html"
   ],
   "indices": {
-    "national": 1,
-    "international": 3,
-    "sports": 3
+    "national": 2,
+    "international": 5,
+    "sports": 5
   }
 }
