@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/articles/cr1ewpd95d21o?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/football/news/12040/13606476/pierre-sage-crystal-palace-sack-manager-with-club-bottom-of-premier-league-table-after-10-matches",
-    "https://www.prothomalo.com/video/bangladesh/50kok7mstj",
     "https://www.cnn.com/videos/world/2023/04/03/finland-prime-minister-sanna-marin-concedes-election-right-wing-party-wins-ovn-intl-ldn-vpx.cnn",
     "https://www.nytimes.com/athletic/live-blogs/manchester-united-carrick-sacked-live-updates-pochettino/sMKxjJsvUDPM/",
     "https://www.bbc.co.uk/bengali/live/cwgklyvj7nrmt?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/football/live-blog/12040/13210475/west-ham-latest-news",
     "https://www.bbc.co.uk/bengali/live/c3j4r1rwpkrwt?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/2023/04/02/europe/french-minister-playboy-cover-intl/index.html",
-    "https://www.nytimes.com/athletic/live-blogs/mlb-lockout-live-updates-free-agency-signings-deadline/cEfiHF9QtKlL/"
+    "https://www.nytimes.com/athletic/live-blogs/mlb-lockout-live-updates-free-agency-signings-deadline/cEfiHF9QtKlL/",
+    "https://www.prothomalo.com/world/middle-east/5kwulemtga",
+    "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+    "https://www.cricinfo.com/ci/content/story/1565313.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 2,
-    "international": 2,
-    "sports": 2
+    "national": 1,
+    "international": 3,
+    "sports": 3
   }
 }
