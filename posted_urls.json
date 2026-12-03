@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/news/liveblog/2026/11/13/iran-war-live-riyadh-china-discuss-houthis-as-group-claims-aramco-attacks?traffic_source=rss",
-    "https://www.skysports.com/cricket/news/12040/13611646/sandpapergate-australia-test-captain-pat-cummins-dismisses-usman-khawajas-claims-over-ball-tampering-scandal-as-utter-nonsense",
-    "https://www.prothomalo.com/religion/islam/4ntae1p6qs",
     "https://www.bbc.co.uk/news/articles/cmq5vd1wdgz6o?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/athletic/live-blogs/commanders-vs-giants-live-score-updates-nfl-tnf-result/4gQzIpJZBsB4/",
     "https://www.bbc.com/bengali/articles/crpdwqq6nxx3o?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/football/live-blog/12040/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "https://www.bbc.co.uk/bengali/live/c6evrn9pn3dyt?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/videos/world/2023/04/03/finland-prime-minister-sanna-marin-concedes-election-right-wing-party-wins-ovn-intl-ldn-vpx.cnn",
-    "https://www.nytimes.com/athletic/live-blogs/tottenham-vs-fulham-live-updates-premier-league-score-result/gSxf5Fm1vPrr/"
+    "https://www.nytimes.com/athletic/live-blogs/tottenham-vs-fulham-live-updates-premier-league-score-result/gSxf5Fm1vPrr/",
+    "https://www.prothomalo.com/bangladesh/it74xw1e65",
+    "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
+    "https://www.cricinfo.com/ci/content/story/1565595.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 2,
-    "international": 2,
-    "sports": 2
+    "national": 1,
+    "international": 3,
+    "sports": 3
   }
 }
