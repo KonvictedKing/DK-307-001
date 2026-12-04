@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/2023/04/04/investing/british-pound-currency-dollar/index.html",
-    "https://www.cricinfo.com/ci/content/story/1562472.html?ex_cid=OTC-RSS",
-    "https://www.prothomalo.com/bangladesh/district/l8xhflojoa",
     "https://www.nytimes.com/2026/11/13/world/middleeast/the-us-israel-relationship-is-broken-heres-how-eisenkot-could-fix-it.html",
     "https://www.skysports.com/cricket/news/12040/13611802/england-crumble-against-australia-in-perth-again-as-mitchell-marshs-side-win-first-odi-amid-sandpapergate-storm",
     "https://www.bbc.com/bengali/articles/c6n83yj07y15o?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1565595.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/cqj9mrw9prn4o?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial?traffic_source=rss",
-    "https://sports.yahoo.com/olympics/articles/secret-weapon-helping-british-athletes-083735441.html"
+    "https://sports.yahoo.com/olympics/articles/secret-weapon-helping-british-athletes-083735441.html",
+    "https://www.prothomalo.com/politics/rc2sm8uuq4",
+    "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/f1/news/12040/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time"
   ],
   "indices": {
-    "national": 2,
-    "international": 5,
-    "sports": 5
+    "national": 1,
+    "international": 1,
+    "sports": 0
   }
 }
