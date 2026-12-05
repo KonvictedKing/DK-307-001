@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/articles/c6rrg51rkz09o?at_medium=RSS&at_campaign=rss",
-    "https://sports.yahoo.com/articles/dissecting-boston-celtics-4-0-233250031.html",
-    "https://www.prothomalo.com/sports/football/3cnm9h0i2e",
     "https://www.cnn.com/2023/04/02/europe/sanna-marin-finland-elections-concedes-intl/index.html",
     "https://www.skysports.com/football/scotland-vs-north-macedonia/report/554098",
     "https://www.bbc.com/bengali/articles/c9m2j86216d0o?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1565682.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/c5pv97pxe1wko?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
-    "https://sports.yahoo.com/soccer/articles/rb-leipzig-goalkeeper-vandevoordt-praises-014400601.html"
+    "https://sports.yahoo.com/soccer/articles/rb-leipzig-goalkeeper-vandevoordt-praises-014400601.html",
+    "https://www.prothomalo.com/bangladesh/district/0lhona47nn",
+    "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/boxing/news/12040/13619958/aaron-mckenna-retains-ibf-middleweight-title-with-ease-after-jevgenijs-aleksejevs-tweaks-shoulder-early-on-in-riyadh"
   ],
   "indices": {
-    "national": 2,
-    "international": 5,
-    "sports": 5
+    "national": 1,
+    "international": 1,
+    "sports": 0
   }
 }
