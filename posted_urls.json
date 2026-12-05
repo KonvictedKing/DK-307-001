@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/2023/04/02/europe/sanna-marin-finland-elections-concedes-intl/index.html",
-    "https://www.skysports.com/football/scotland-vs-north-macedonia/report/554098",
-    "https://www.bbc.com/bengali/articles/c9m2j86216d0o?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/11/13/world/middleeast/eisenkot-netanyahu-racism-arabs.html",
     "https://www.nytimes.com/athletic/live-blogs/faa-nationwide-ground-stop-flight-delays-cancellations-sports-college-teams-travel-updates/fSxpSclAr79u/",
     "https://www.prothomalo.com/bangladesh/bfmuc9ib8o",
@@ -349,11 +346,14 @@
     "https://sports.yahoo.com/soccer/articles/rb-leipzig-goalkeeper-vandevoordt-praises-014400601.html",
     "https://www.prothomalo.com/bangladesh/district/0lhona47nn",
     "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/boxing/news/12040/13619958/aaron-mckenna-retains-ibf-middleweight-title-with-ease-after-jevgenijs-aleksejevs-tweaks-shoulder-early-on-in-riyadh"
+    "https://www.skysports.com/boxing/news/12040/13619958/aaron-mckenna-retains-ibf-middleweight-title-with-ease-after-jevgenijs-aleksejevs-tweaks-shoulder-early-on-in-riyadh",
+    "https://www.bbc.com/bengali/articles/cw5y138p19klo?at_medium=RSS&at_campaign=rss",
+    "https://www.cnn.com/2023/04/02/europe/sanna-marin-finland-elections-concedes-intl/index.html",
+    "https://www.nytimes.com/athletic/7838118/2026/12/05/red-wings-vs-bruins-stream-how-to-watch-dec-5/"
   ],
   "indices": {
-    "national": 1,
-    "international": 1,
-    "sports": 0
+    "national": 2,
+    "international": 2,
+    "sports": 2
   }
 }
