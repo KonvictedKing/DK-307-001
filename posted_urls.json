@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/economy/2026/11/13/the-fight-over-canadian-steelworker-jobs?traffic_source=rss",
-    "https://www.cricinfo.com/ci/content/story/1562537.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/c8vg2lq2l0deo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/c6rrg51rkz09o?at_medium=RSS&at_campaign=rss",
     "https://sports.yahoo.com/articles/dissecting-boston-celtics-4-0-233250031.html",
     "https://www.prothomalo.com/sports/football/3cnm9h0i2e",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/7836939/2026/12/04/chargers-qb-justin-herbert-practices-again-trending-toward-playing-sunday/",
     "https://www.prothomalo.com/sports/cricket/81fkrkbuqw",
     "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
-    "https://www.cricinfo.com/ci/content/story/1565682.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1565682.html?ex_cid=OTC-RSS",
+    "https://www.bbc.com/bengali/articles/c5pv97pxe1wko?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
+    "https://sports.yahoo.com/soccer/articles/rb-leipzig-goalkeeper-vandevoordt-praises-014400601.html"
   ],
   "indices": {
-    "national": 1,
-    "international": 3,
-    "sports": 3
+    "national": 2,
+    "international": 5,
+    "sports": 5
   }
 }
