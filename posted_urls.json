@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.theguardian.com/world/2026/nov/11/red-brigades-leonardo-bertulazzi-escapes-house-arrest-argentina",
-    "https://www.cricinfo.com/ci/content/story/1562571.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/ckwy9xxwdn0qo?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/editorial/longform/2026/11/14/young-musicians-connect-a-community-across-the-line-of-control?traffic_source=rss",
     "https://sports.yahoo.com/articles/michigan-state-football-game-time-140722565.html",
     "https://www.prothomalo.com/sports/football/efo09zjsvj",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/7838118/2026/12/05/red-wings-vs-bruins-stream-how-to-watch-dec-5/",
     "https://www.prothomalo.com/bangladesh/district/rdk6xkmhln",
     "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
-    "https://www.cricinfo.com/ci/content/story/1565743.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1565743.html?ex_cid=OTC-RSS",
+    "https://www.bbc.com/bengali/articles/cj20qlw5kwxro?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+    "https://sports.yahoo.com/nhl/articles/bruins-vs-red-wings-score-170001204.html"
   ],
   "indices": {
-    "national": 1,
-    "international": 3,
-    "sports": 3
+    "national": 2,
+    "international": 5,
+    "sports": 5
   }
 }
