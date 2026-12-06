@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/articles/cqx2wyvyr3zzo?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/rugby-union/live-blog/12040/13612004/wales-vs-new-zealand-england-vs-japan-live-nations-championship-updates-latest-scores-team-news-commentary-from-cardiff-twickenham",
-    "https://www.bbc.com/bengali/articles/c3j4rvv5ex12o?at_medium=RSS&at_campaign=rss",
     "https://cnn.it/40OSomK",
     "https://www.nytimes.com/athletic/live-blogs/usc-vs-indiana-live-updates-college-football-score-result/8e1tokUlTOAG/",
     "https://www.prothomalo.com/bangladesh/district/o6quxfkn3i",
@@ -349,11 +346,14 @@
     "https://sports.yahoo.com/nhl/articles/bruins-vs-red-wings-score-170001204.html",
     "https://www.prothomalo.com/politics/5cvozplk3l",
     "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580"
+    "https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580",
+    "https://www.bbc.com/bengali/articles/cqly42v20e85o?at_medium=RSS&at_campaign=rss",
+    "https://www.cnn.com/videos/politics/2023/04/02/john-fetterman-depression-downward-spiral-acostanr-sot-vpx.cnn",
+    "https://www.nytimes.com/athletic/live-blogs/ucla-vs-indiana-live-score-updates-big-10-championship-game-result/h5Cb5PbdDrva/"
   ],
   "indices": {
-    "national": 1,
-    "international": 1,
-    "sports": 0
+    "national": 2,
+    "international": 2,
+    "sports": 2
   }
 }
