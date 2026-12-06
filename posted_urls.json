@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/11/14/world/europe/student-protests-pensions-generations.html",
-    "https://www.cricinfo.com/ci/content/story/1562647.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/cq98xdy1yx6po?at_medium=RSS&at_campaign=rss",
     "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
     "https://sports.yahoo.com/betting/promos/article/hard-rock-bet-new-customer-bonus-bet-5-on-usc-vs-indiana-on-saturday-get-500-in-no-sweat-bets-230000581.html",
     "https://www.prothomalo.com/bangladesh/capital/n1eezay0c7",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/ucla-vs-indiana-live-score-updates-big-10-championship-game-result/h5Cb5PbdDrva/",
     "https://www.prothomalo.com/entertainment/ott/45e3t2j9zs",
     "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-    "https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS",
+    "https://www.bbc.co.uk/bengali/live/cm7427p17yd7t?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
+    "https://sports.yahoo.com/college-football/articles/play-call-him-fired-fans-092349283.html"
   ],
   "indices": {
-    "national": 1,
-    "international": 3,
-    "sports": 3
+    "national": 2,
+    "international": 5,
+    "sports": 5
   }
 }
