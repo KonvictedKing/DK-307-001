@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/news/2026/11/14/netanyahu-says-only-a-unity-government-can-guarantee-israels-security?traffic_source=rss",
-    "https://www.skysports.com/watch/video/13612362/mirra-andreeva-vs-jessica-pegula-wta-finals-highlights",
-    "https://www.bbc.com/bengali/articles/cj5y13ller4no?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/c6wy9lynq4qno?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/athletic/live-blogs/texas-vs-lsu-live-updates-college-football-score-result/EdJNZicc6JhW/",
     "https://www.prothomalo.com/video/bangladesh/15wigogqnu",
@@ -349,11 +346,14 @@
     "https://sports.yahoo.com/college-football/articles/play-call-him-fired-fans-092349283.html",
     "https://www.prothomalo.com/video/bangladesh/nykt6i0ixl",
     "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/cricket/news/12040/13620696/england-fast-bowler-josh-tongue-ruled-out-of-south-africa-tour-with-toe-injury"
+    "https://www.skysports.com/cricket/news/12040/13620696/england-fast-bowler-josh-tongue-ruled-out-of-south-africa-tour-with-toe-injury",
+    "https://www.bbc.com/bengali/articles/cx8dv5d17d2qo?at_medium=RSS&at_campaign=rss",
+    "https://cnn.it/40OSomK",
+    "https://www.nytimes.com/athletic/live-blogs/nfl-week-13-scores-live-updates-schedule-injuries-highlights/KuQyHxLEsHl4/"
   ],
   "indices": {
-    "national": 1,
-    "international": 1,
-    "sports": 0
+    "national": 2,
+    "international": 2,
+    "sports": 2
   }
 }
