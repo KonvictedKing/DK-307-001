@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/sports/2026/11/15/morocco-becomes-first-arab-nation-in-fifas-top-five-mens-rankings?traffic_source=rss",
-    "https://www.nytimes.com/athletic/live-blogs/shelton-vs-fils-live-updates-atp-finals-2026-score-result/ZvCGqwLrJE0d/",
-    "https://www.prothomalo.com/sports/cricket/9yiv52pr1l",
     "https://www.bbc.co.uk/news/articles/cqn4e2py48kwo?at_medium=RSS&at_campaign=rss",
     "https://www.cricinfo.com/ci/content/story/1562785.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/c6e9kgpe9n4ko?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/snooker/news/12040/13620950/masters-2027-snooker-ronnie-osullivan-drawn-against-defending-champion-kyren-wilson-in-first-round",
     "https://www.bbc.com/bengali/articles/cq8j4x44lmp1o?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/style/article/beauty-skincare-climate/index.html",
-    "https://www.nytimes.com/athletic/7844295/2026/12/07/how-to-watch-nfl-week-14-2026-tv-streaming/"
+    "https://www.nytimes.com/athletic/7844295/2026/12/07/how-to-watch-nfl-week-14-2026-tv-streaming/",
+    "https://www.prothomalo.com/video/international/g3jv5qokii",
+    "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+    "https://www.cricinfo.com/ci/content/story/1565946.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 2,
-    "international": 2,
-    "sports": 2
+    "national": 1,
+    "international": 3,
+    "sports": 3
   }
 }
