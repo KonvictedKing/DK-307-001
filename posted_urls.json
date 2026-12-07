@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/style/article/beauty-skincare-climate/index.html",
-    "https://www.cricinfo.com/ci/content/story/1562673.html?ex_cid=OTC-RSS",
-    "https://www.bbc.co.uk/bengali/live/cq5y1m621n1kt?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/11/15/world/europe/ron-arad-missing-israel-iran-asgari-hunt.html",
     "https://sports.yahoo.com/articles/dominant-australia-defeat-zealand-mens-105251290.html",
     "https://www.prothomalo.com/sports/cricket/pbl3tizo6f",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/nfl-week-13-scores-live-updates-schedule-injuries-highlights/KuQyHxLEsHl4/",
     "https://www.prothomalo.com/bangladesh/d1u3jk08az",
     "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
-    "https://www.cricinfo.com/ci/content/story/1565882.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1565882.html?ex_cid=OTC-RSS",
+    "https://www.bbc.com/bengali/articles/c9gkl2r543vgo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
+    "https://sports.yahoo.com/horse-racing/articles/nyra-handicapper-serling-stepping-away-003845680.html"
   ],
   "indices": {
-    "national": 1,
-    "international": 3,
-    "sports": 3
+    "national": 2,
+    "international": 5,
+    "sports": 5
   }
 }
