@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.theguardian.com/world/2026/nov/16/pope-leo-speech-peru-justice-for-amazon-activists-environment",
-    "https://www.nytimes.com/athletic/live-blogs/steelers-vs-bengals-live-score-updates-nfl-snf-result/sU3xI1wjZlZp/",
-    "https://www.prothomalo.com/bangladesh/58wo0tvly6",
     "https://www.aljazeera.com/news/2026/11/16/asean-china-fall-short-of-agreeing-on-south-china-sea-code?traffic_source=rss",
     "https://www.cricinfo.com/ci/content/story/1560353.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/cm894xx42e70o?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/nfl/news/12040/13621370/jalen-hurts-making-positive-progress-in-blood-clots-recovery-according-to-agent-of-philadelphia-eagles-quarterback",
     "https://www.bbc.com/bengali/articles/cqn0d8k1y681o?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/2023/04/03/health/nasal-vaccine-sterilizing-immunity/index.html",
-    "https://www.nytimes.com/athletic/7833885/2026/12/08/pat-cummins-australia-captain-sandpapergate/"
+    "https://www.nytimes.com/athletic/7833885/2026/12/08/pat-cummins-australia-captain-sandpapergate/",
+    "https://www.prothomalo.com/bangladesh/district/qdkq56u6dg",
+    "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+    "https://www.cricinfo.com/ci/content/story/1566058.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 2,
-    "international": 2,
-    "sports": 2
+    "national": 1,
+    "international": 3,
+    "sports": 3
   }
 }
