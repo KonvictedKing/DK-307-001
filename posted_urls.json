@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/news/2026/11/16/asean-china-fall-short-of-agreeing-on-south-china-sea-code?traffic_source=rss",
-    "https://www.cricinfo.com/ci/content/story/1560353.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/cm894xx42e70o?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cqvg2xgyvnjpo?at_medium=RSS&at_campaign=rss",
     "https://sports.yahoo.com/articles/inside-victor-wembanyamas-search-move-112235174.html",
     "https://www.prothomalo.com/bangladesh/9z28mr6j4h",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/7833885/2026/12/08/pat-cummins-australia-captain-sandpapergate/",
     "https://www.prothomalo.com/bangladesh/district/qdkq56u6dg",
     "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
-    "https://www.cricinfo.com/ci/content/story/1566058.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1566058.html?ex_cid=OTC-RSS",
+    "https://www.bbc.co.uk/bengali/live/c61wr27vdjlxt?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss",
+    "https://sports.yahoo.com/f1/articles/alonso-cites-two-titles-while-205000738.html"
   ],
   "indices": {
-    "national": 1,
-    "international": 3,
-    "sports": 3
+    "national": 2,
+    "international": 5,
+    "sports": 5
   }
 }
