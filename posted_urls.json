@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/2023/04/03/health/nasal-vaccine-sterilizing-immunity/index.html",
-    "https://sports.yahoo.com/articles/kirk-cousins-emotional-vikings-win-224424512.html",
-    "https://www.prothomalo.com/sports/football/qrklcq6u3r",
     "https://www.nytimes.com/2026/11/15/world/canada/grizzly-bear-boss-banff-national-park-alberta.html",
     "https://www.skysports.com/football/spain-vs-england/report/554117",
     "https://www.bbc.com/bengali/articles/c3n0ldj8jjngo?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1565946.html?ex_cid=OTC-RSS",
     "https://www.bbc.co.uk/bengali/live/cqwy038dn6n0t?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
-    "https://sports.yahoo.com/mens-college-basketball/articles/good-times-create-weak-men-231500498.html"
+    "https://sports.yahoo.com/mens-college-basketball/articles/good-times-create-weak-men-231500498.html",
+    "https://www.prothomalo.com/bangladesh/district/kn9kg3xu09",
+    "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/nfl/news/12040/13621370/jalen-hurts-making-positive-progress-in-blood-clots-recovery-according-to-agent-of-philadelphia-eagles-quarterback"
   ],
   "indices": {
-    "national": 2,
-    "international": 5,
-    "sports": 5
+    "national": 1,
+    "international": 1,
+    "sports": 0
   }
 }
