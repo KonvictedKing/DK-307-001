@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/11/16/world/europe/austria-karin-kneissl-citizenship.html",
-    "https://www.nytimes.com/athletic/live-blogs/nfl-live-updates-news-week-10-results/XI4XTTSsypAp/",
-    "https://www.prothomalo.com/bangladesh/crime/i8i679ee6d",
     "https://www.theguardian.com/world/2026/nov/16/eu-states-immigration-return-hubs-rwanda",
     "https://www.cricinfo.com/ci/content/story/1562885.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/c65y17vljqkeo?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/tennis/news/12040/13621708/emma-raducanu-takes-protected-ranking-for-2027-australian-open-as-she-bids-to-return-from-injury",
     "https://www.bbc.com/bengali/articles/cr3eg2473w98o?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/videos/world/2023/04/03/man-throws-yogurt-on-women-iran-president-raisi-hijab-is-law-nada-bashir-ovn-intl-ldn-vpx.cnn",
-    "https://www.nytimes.com/athletic/7847417/2026/12/09/boxing-tyson-fury-travellers/"
+    "https://www.nytimes.com/athletic/7847417/2026/12/09/boxing-tyson-fury-travellers/",
+    "https://www.prothomalo.com/bangladesh/district/8kjtemcajr",
+    "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
+    "https://www.cricinfo.com/ci/content/story/1566242.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 2,
-    "international": 2,
-    "sports": 2
+    "national": 1,
+    "international": 3,
+    "sports": 3
   }
 }
