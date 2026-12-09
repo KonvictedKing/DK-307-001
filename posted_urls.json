@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/articles/cqvg2xgyvnjpo?at_medium=RSS&at_campaign=rss",
-    "https://sports.yahoo.com/articles/inside-victor-wembanyamas-search-move-112235174.html",
-    "https://www.prothomalo.com/bangladesh/9z28mr6j4h",
     "https://www.cnn.com/videos/world/2023/04/03/man-throws-yogurt-on-women-iran-president-raisi-hijab-is-law-nada-bashir-ovn-intl-ldn-vpx.cnn",
     "https://www.skysports.com/cricket/news/12040/13612556/sky-sports-news-presenter-david-fulton-to-become-director-of-cricket-at-kent-the-county-he-used-to-captain",
     "https://www.bbc.co.uk/bengali/live/c52e8xgg8lnpt?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1566058.html?ex_cid=OTC-RSS",
     "https://www.bbc.co.uk/bengali/live/c61wr27vdjlxt?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss",
-    "https://sports.yahoo.com/f1/articles/alonso-cites-two-titles-while-205000738.html"
+    "https://sports.yahoo.com/f1/articles/alonso-cites-two-titles-while-205000738.html",
+    "https://www.prothomalo.com/sports/gs2zxjmn4b",
+    "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/tennis/news/12040/13621708/emma-raducanu-takes-protected-ranking-for-2027-australian-open-as-she-bids-to-return-from-injury"
   ],
   "indices": {
-    "national": 2,
-    "international": 5,
-    "sports": 5
+    "national": 1,
+    "international": 1,
+    "sports": 0
   }
 }
