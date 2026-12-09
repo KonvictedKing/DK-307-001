@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.theguardian.com/world/2026/nov/16/eu-states-immigration-return-hubs-rwanda",
-    "https://www.cricinfo.com/ci/content/story/1562885.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/c65y17vljqkeo?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/11/17/gunfire-erupts-in-occupied-west-bank-settler-attack?traffic_source=rss",
     "https://sports.yahoo.com/articles/josh-allen-not-top-3-042000752.html",
     "https://www.prothomalo.com/politics/0jgcjbwf6l",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/7847417/2026/12/09/boxing-tyson-fury-travellers/",
     "https://www.prothomalo.com/bangladesh/district/8kjtemcajr",
     "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
-    "https://www.cricinfo.com/ci/content/story/1566242.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1566242.html?ex_cid=OTC-RSS",
+    "https://www.bbc.co.uk/bengali/live/ckz742gp4x4vt?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss",
+    "https://sports.yahoo.com/tennis/articles/atp-tour-confirms-controversial-prize-214545686.html"
   ],
   "indices": {
-    "national": 1,
-    "international": 3,
-    "sports": 3
+    "national": 2,
+    "international": 5,
+    "sports": 5
   }
 }
