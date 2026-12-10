@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/2023/04/03/middleeast/israel-protests-military-veterans-intl-cmd/index.html",
-    "https://www.nytimes.com/athletic/live-blogs/atp-finals-2026-live-updates-schedule-scores-results/t2zHtLNMIMTO/",
-    "https://www.prothomalo.com/video/bangladesh/vcs8je2ghe",
     "https://www.nytimes.com/live/2026/11/17/world/trump-asean-summit",
     "https://www.cricinfo.com/ci/content/story/1562958.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/cr93080g1z73o?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/football/news/12040/13622142/arsenal-2-4-real-madrid-jose-mourinho-says-his-team-exploited-arsenals-dna-as-jude-bellingham-praises-manager-masterclass",
     "https://www.bbc.co.uk/bengali/live/cm04wyz54w47t?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/2023/04/03/investing/premarket-stocks-trading/index.html",
-    "https://www.nytimes.com/athletic/7851193/2026/12/10/fantasy-hockey-trends-week-12-evangelista-edvinsson/"
+    "https://www.nytimes.com/athletic/7851193/2026/12/10/fantasy-hockey-trends-week-12-evangelista-edvinsson/",
+    "https://www.prothomalo.com/sports/cricket/brxlzih69m",
+    "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+    "https://www.cricinfo.com/ci/content/story/1566431.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 2,
-    "international": 2,
-    "sports": 2
+    "national": 1,
+    "international": 3,
+    "sports": 3
   }
 }
