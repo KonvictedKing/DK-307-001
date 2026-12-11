@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/live/2026/11/17/world/trump-asean-summit",
-    "https://www.cricinfo.com/ci/content/story/1562958.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/cr93080g1z73o?at_medium=RSS&at_campaign=rss",
     "https://www.theguardian.com/sport/2026/nov/16/us-basketball-player-arrested-with-75lb-of-marijuana-at-nigerian-airport-say-authorities",
     "https://sports.yahoo.com/articles/utsa-vs-uab-5-players-225032738.html",
     "https://www.prothomalo.com/sports/football/q1a78qiu9c",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/7851193/2026/12/10/fantasy-hockey-trends-week-12-evangelista-edvinsson/",
     "https://www.prothomalo.com/sports/cricket/brxlzih69m",
     "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
-    "https://www.cricinfo.com/ci/content/story/1566431.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1566431.html?ex_cid=OTC-RSS",
+    "https://www.bbc.com/bengali/articles/c6m2l1pg08ldo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss",
+    "https://sports.yahoo.com/nba/articles/warriors-draymond-green-scratch-game-044230932.html"
   ],
   "indices": {
-    "national": 1,
-    "international": 3,
-    "sports": 3
+    "national": 2,
+    "international": 5,
+    "sports": 5
   }
 }
