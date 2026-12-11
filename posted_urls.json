@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.theguardian.com/sport/2026/nov/16/us-basketball-player-arrested-with-75lb-of-marijuana-at-nigerian-airport-say-authorities",
-    "https://sports.yahoo.com/articles/utsa-vs-uab-5-players-225032738.html",
-    "https://www.prothomalo.com/sports/football/q1a78qiu9c",
     "https://www.aljazeera.com/news/2026/11/17/haitians-protest-in-support-of-el-salvadors-anti-gang-troop-deployment?traffic_source=rss",
     "https://www.skysports.com/football/wales-vs-portugal/report/554136",
     "https://www.bbc.com/bengali/articles/cqr7ge23l9njo?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1566431.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/c6m2l1pg08ldo?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss",
-    "https://sports.yahoo.com/nba/articles/warriors-draymond-green-scratch-game-044230932.html"
+    "https://sports.yahoo.com/nba/articles/warriors-draymond-green-scratch-game-044230932.html",
+    "https://www.prothomalo.com/video/entertainment/q85y7jq984",
+    "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/f1/news/12040/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp"
   ],
   "indices": {
-    "national": 2,
-    "international": 5,
-    "sports": 5
+    "national": 1,
+    "international": 1,
+    "sports": 0
   }
 }
