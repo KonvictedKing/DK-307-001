@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/articles/cw772jk4rvmxo?at_medium=RSS&at_campaign=rss",
-    "https://www.nytimes.com/athletic/7791238/2026/11/17/cutter-gauthier-hat-trick-nhl-ducks-history/",
-    "https://www.tbsnews.net/economy/bazaar/commodities-continue-be-dearer-328855",
     "https://www.cnn.com/2023/04/03/middleeast/kurdish-kingmaker-turkish-elections-mime-intl/index.html",
     "https://www.cricinfo.com/ci/content/story/1563091.html?ex_cid=OTC-RSS",
     "https://www.kishoralo.com/other/beoakdb5wv",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/f1/news/12040/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp",
     "https://www.bbc.com/bengali/articles/cry49e5e4d2no?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/2023/04/03/middleeast/israel-protests-military-veterans-intl-cmd/index.html",
-    "https://www.nytimes.com/athletic/live-blogs/fury-vs-joshua-live-updates-fight-results-time-netflix/eIIM601XGzhJ/"
+    "https://www.nytimes.com/athletic/live-blogs/fury-vs-joshua-live-updates-fight-results-time-netflix/eIIM601XGzhJ/",
+    "https://www.kishoralo.com/feature/p5powh1fl5",
+    "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+    "https://www.cricinfo.com/ci/content/story/1566613.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 2,
-    "international": 2,
-    "sports": 2
+    "national": 1,
+    "international": 3,
+    "sports": 3
   }
 }
