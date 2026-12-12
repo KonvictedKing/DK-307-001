@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/2023/04/03/middleeast/kurdish-kingmaker-turkish-elections-mime-intl/index.html",
-    "https://www.cricinfo.com/ci/content/story/1563091.html?ex_cid=OTC-RSS",
-    "https://www.kishoralo.com/other/beoakdb5wv",
     "https://www.nytimes.com/2026/11/18/world/europe/autocrats-psychology-support.html",
     "https://sports.yahoo.com/articles/no-11-kansas-routs-unlv-053235496.html",
     "https://www.bbc.co.uk/bengali/live/cwe9kn24gdn9t?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/fury-vs-joshua-live-updates-fight-results-time-netflix/eIIM601XGzhJ/",
     "https://www.kishoralo.com/feature/p5powh1fl5",
     "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
-    "https://www.cricinfo.com/ci/content/story/1566613.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1566613.html?ex_cid=OTC-RSS",
+    "https://www.bbc.com/bengali/articles/cq62p90nd7xno?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss",
+    "https://sports.yahoo.com/mens-college-basketball/articles/siena-mens-basketball-seeks-2nd-120000060.html"
   ],
   "indices": {
-    "national": 1,
-    "international": 3,
-    "sports": 3
+    "national": 2,
+    "international": 5,
+    "sports": 5
   }
 }
