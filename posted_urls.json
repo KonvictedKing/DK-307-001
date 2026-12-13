@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/videos/c8p3vw4q6nzzo?at_medium=RSS&at_campaign=rss",
-    "https://www.cricinfo.com/ci/content/story/1563151.html?ex_cid=OTC-RSS",
-    "https://www.bbc.co.uk/bengali/live/c6j4r8jnvx2yt?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/2023/04/03/investing/dogecoin-elon-musk-twitter/index.html",
     "https://sports.yahoo.com/articles/john-collins-scores-20-points-034837195.html",
     "https://www.prothomalo.com/video/bangladesh/dkxk5628ll",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/heisman-trophy-live-updates-results-predictions-finalists-speech/0TnO17X74XfR/",
     "https://www.bbc.com/bengali/articles/c6evrm8kg4zvo?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
-    "https://www.cricinfo.com/ci/content/story/1566812.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1566812.html?ex_cid=OTC-RSS",
+    "https://www.tbsnews.net/sports/mithun-mushfiqur-fifties-guide-tigers-win-warm",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/13/hondurans-burn-sculpture-of-a-palestinian-girl-in-anti-war-protest?traffic_source=rss",
+    "https://sports.yahoo.com/nfl/articles/broncos-vs-jets-week-14-174000608.html"
   ],
   "indices": {
-    "national": 2,
-    "international": 3,
-    "sports": 3
+    "national": 0,
+    "international": 5,
+    "sports": 5
   }
 }
