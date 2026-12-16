@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.theguardian.com/us-news/2026/nov/20/california-coastal-communities-alert-big-waves-hit-state",
-    "https://www.cricinfo.com/ci/content/story/1563296.html?ex_cid=OTC-RSS",
-    "https://www.tbsnews.net/sports/south-africa-and-pakistan-battle-survival",
     "https://www.aljazeera.com/video/newsfeed/2026/11/20/brexit-debate-returns-as-uk-pm-seeks-closer-eu-ties?traffic_source=rss",
     "https://sports.yahoo.com/articles/koepka-admits-scheffler-2024-dominance-125333933.html",
     "https://www.prothomalo.com/religion/islam/6mb72k2pj6",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/nba-news-2026-scores-schedule-highlights/8sp43nAc6JqU/",
     "https://www.prothomalo.com/technology/ud7p1t35sq",
     "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-    "https://www.cricinfo.com/ci/content/story/1566693.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1566693.html?ex_cid=OTC-RSS",
+    "https://www.bbc.com/bengali/articles/cm0ev0y5y97ro?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
+    "https://sports.yahoo.com/nba/articles/celtics-best-team-east-now-145000749.html"
   ],
   "indices": {
-    "national": 1,
-    "international": 3,
-    "sports": 3
+    "national": 2,
+    "international": 5,
+    "sports": 5
   }
 }
