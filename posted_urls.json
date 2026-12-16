@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://edition.cnn.com/webview/politics/live-news/trump-indictment-stormy-daniels-news-04-03-23/index.html",
-    "https://www.skysports.com/f1/live-blog/12040/13613211/f1-las-vegas-gp-live-friday-practice-updates-results-stream-highlights-from-formula-1-race-weekend-in-the-usa",
-    "https://www.prothomalo.com/bangladesh/district/0d7uw9ff00",
     "https://www.nytimes.com/2026/11/19/world/europe/myanmar-genocide-icj-decision-.html",
     "https://www.nytimes.com/athletic/live-blogs/f1-las-vegas-gp-live-updates-fp1-fp2-times-results/VxLr959bHnHh/",
     "https://www.bbc.com/bengali/articles/cw1mdn3gv8mdo?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://sports.yahoo.com/nhl/articles/utah-never-afraid-face-colorado-070258185.html",
     "https://www.prothomalo.com/sports/cricket/491qz3c838",
     "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/darts/live-blog/12040/13623756/world-darts-championship-live-scores-results-with-justin-hood-charlie-manby-jonny-clayton-in-action-at-ally-pally"
+    "https://www.skysports.com/darts/live-blog/12040/13623756/world-darts-championship-live-scores-results-with-justin-hood-charlie-manby-jonny-clayton-in-action-at-ally-pally",
+    "https://www.bbc.com/bengali/articles/c65y1n032vweo?at_medium=RSS&at_campaign=rss",
+    "https://edition.cnn.com/webview/politics/live-news/trump-indictment-stormy-daniels-news-04-03-23/index.html",
+    "https://www.nytimes.com/athletic/live-blogs/nba-news-2026-scores-schedule-highlights/8sp43nAc6JqU/"
   ],
   "indices": {
-    "national": 1,
-    "international": 1,
-    "sports": 0
+    "national": 2,
+    "international": 2,
+    "sports": 2
   }
 }
