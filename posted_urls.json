@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/video/newsfeed/2026/11/21/bahrain-says-iranian-attack-hits-industrial-facility?traffic_source=rss",
-    "https://www.nytimes.com/athletic/live-blogs/college-football-week-12-scores-live-updates-schedule-highlights/3c7IoC2HRgVv/",
-    "https://www.bbc.com/bengali/articles/cqp8g3yej67lo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/c6wy0qj7w5zqo?at_medium=RSS&at_campaign=rss",
     "https://www.cricinfo.com/ci/content/story/1563497.html?ex_cid=OTC-RSS",
     "https://www.tbsnews.net/sports/sarfaraz-blames-another-batting-collapse-loss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/boxing/news/12040/13624997/tyson-furys-manager-believes-british-heavyweight-boxer-will-fight-on-and-could-rematch-anthony-joshua-at-wembley-in-summer-2027",
     "https://www.tbsnews.net/sports/ruman-becomes-first-bangladeshi-archer-win-world-cup-medal",
     "https://www.cnn.com/2023/04/03/tech/china-micron-probe-us-chip-war-intl-hnk/index.html",
-    "https://www.nytimes.com/athletic/7871190/2026/12/17/boise-state-vs-texas-stream-how-to-watch-dec-19/"
+    "https://www.nytimes.com/athletic/7871190/2026/12/17/boise-state-vs-texas-stream-how-to-watch-dec-19/",
+    "https://www.prothomalo.com/bangladesh/capital/liyoqbx5eq",
+    "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
+    "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 0,
-    "international": 2,
-    "sports": 2
+    "national": 1,
+    "international": 3,
+    "sports": 3
   }
 }
