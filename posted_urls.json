@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/sports/2026/11/21/gianni-infantinos-fifa-re-election-backed-by-south-americas-conmebol?traffic_source=rss",
-    "https://www.skysports.com/cricket/live-blog/12040/13614441/australia-vs-england-first-t20i-live-score-over-by-over-updates-and-analysis-from-series-opener-in-melbourne",
-    "https://www.tbsnews.net/sports/shakib-believes-batting-no3-best-him",
     "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/athletic/live-blogs/premier-league-live-updates-scores-results-news/XgcjO3hBj7Js/",
     "https://www.prothomalo.com/bangladesh/yngq3se3q7",
@@ -349,11 +346,14 @@
     "https://sports.yahoo.com/womens-college-basketball/articles/no-1-south-carolina-too-032750678.html",
     "https://www.prothomalo.com/business/economics/uqj7dypchn",
     "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/football/news/12040/13624651/xxxx-paper-talk"
+    "https://www.skysports.com/football/news/12040/13624651/xxxx-paper-talk",
+    "https://www.bbc.co.uk/bengali/live/c8dx11n0qxxwt?at_medium=RSS&at_campaign=rss",
+    "https://www.cnn.com/videos/politics/2023/04/05/maggie-haberman-donald-trump-speech-indictment-reaction-sot-cnntm-vpx.cnn",
+    "https://www.nytimes.com/athletic/7868349/2026/12/17/16-stats-nhl-macklin-celebrini-sharks/"
   ],
   "indices": {
-    "national": 1,
-    "international": 1,
-    "sports": 0
+    "national": 2,
+    "international": 2,
+    "sports": 2
   }
 }
