@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/11/20/world/europe/britain-and-brussels-have-begun-a-brexit-rollback-how-far-will-it-go.html",
-    "https://www.cricinfo.com/ci/content/story/1563390.html?ex_cid=OTC-RSS",
-    "https://www.prothomalo.com/technology/science/i1aewzr6s7",
     "https://www.theguardian.com/global-development/2026/nov/19/women-girls-rights-rape-sexual-violence-africa-marriage-unfpa",
     "https://sports.yahoo.com/articles/travis-kelce-play-week-final-021255454.html",
     "https://www.bbc.com/bengali/articles/cwp9dn4zerj4o?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/liverpool-vs-bournemouth-live-updates-carabao-cup-score-result/pO2BsT6tiQsn/",
     "https://www.bbc.com/bengali/articles/crvg2972jl4eo?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
-    "https://www.cricinfo.com/ci/content/story/1567339.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1567339.html?ex_cid=OTC-RSS",
+    "https://www.tbsnews.net/sports/afghans-search-maiden-win-face-mighty-england",
+    "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
+    "https://sports.yahoo.com/womens-college-basketball/articles/no-1-south-carolina-too-032750678.html"
   ],
   "indices": {
-    "national": 2,
-    "international": 3,
-    "sports": 3
+    "national": 0,
+    "international": 5,
+    "sports": 5
   }
 }
