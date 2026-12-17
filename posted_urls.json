@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/11/21/world/americas/mexico-el-chapo-isidro-captured-drugs.html",
-    "https://sports.yahoo.com/articles/uh-quarterback-conner-weigman-ruled-175908339.html",
-    "https://www.tbsnews.net/sports/ruman-becomes-first-bangladeshi-archer-win-world-cup-medal",
     "https://www.theguardian.com/world/2026/nov/18/european-commission-accused-sugarcoating-figures-egypt-loans",
     "https://www.skysports.com/football/live-blog/12040/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
     "https://www.prothomalo.com/sports/football/2bc3zswonx",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1567457.html?ex_cid=OTC-RSS",
     "https://www.prothomalo.com/video/bangladesh/8fejdz7r1l",
     "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
-    "https://sports.yahoo.com/boxing/articles/eddie-hearns-matchroom-boxing-sale-165209771.html"
+    "https://sports.yahoo.com/boxing/articles/eddie-hearns-matchroom-boxing-sale-165209771.html",
+    "https://www.bbc.com/bengali/articles/c6zjrr4kl2vyo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/boxing/news/12040/13624997/tyson-furys-manager-believes-british-heavyweight-boxer-will-fight-on-and-could-rematch-anthony-joshua-at-wembley-in-summer-2027"
   ],
   "indices": {
-    "national": 1,
-    "international": 5,
-    "sports": 5
+    "national": 2,
+    "international": 1,
+    "sports": 0
   }
 }
