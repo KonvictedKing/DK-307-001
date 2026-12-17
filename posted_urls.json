@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
-    "https://www.nytimes.com/athletic/live-blogs/premier-league-live-updates-scores-results-news/XgcjO3hBj7Js/",
-    "https://www.prothomalo.com/bangladesh/yngq3se3q7",
     "https://www.cnn.com/2023/04/03/tech/china-micron-probe-us-chip-war-intl-hnk/index.html",
     "https://www.cricinfo.com/ci/content/story/1563472.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/c3pw4z24p9j1o?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/football/news/12040/13624651/xxxx-paper-talk",
     "https://www.bbc.co.uk/bengali/live/c8dx11n0qxxwt?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/videos/politics/2023/04/05/maggie-haberman-donald-trump-speech-indictment-reaction-sot-cnntm-vpx.cnn",
-    "https://www.nytimes.com/athletic/7868349/2026/12/17/16-stats-nhl-macklin-celebrini-sharks/"
+    "https://www.nytimes.com/athletic/7868349/2026/12/17/16-stats-nhl-macklin-celebrini-sharks/",
+    "https://www.tbsnews.net/sports/shakib-believes-batting-no3-best-him",
+    "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+    "https://www.cricinfo.com/ci/content/story/1567457.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 2,
-    "international": 2,
-    "sports": 2
+    "national": 0,
+    "international": 3,
+    "sports": 3
   }
 }
