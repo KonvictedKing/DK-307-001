@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.theguardian.com/world/2026/nov/22/blast-russian-ship-suspected-drone-attack-benghazi-libya",
-    "https://www.cricinfo.com/ci/content/story/1563667.html?ex_cid=OTC-RSS",
-    "https://www.bbc.co.uk/bengali/live/c39w9g5994x4t?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/11/23/iran-threatens-response-to-any-attack-amid-naval-blockade?traffic_source=rss",
     "https://sports.yahoo.com/articles/nc-state-5-5-point-124714767.html",
     "https://www.prothomalo.com/bangladesh/kgfs8223dh",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/7819891/2026/12/18/lauren-macuga-alpine-skiing-olympics-world-cup-lindsey-vonn/",
     "https://www.tbsnews.net/sports/proteas-thrash-afghans-grab-first-win",
     "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
-    "https://www.cricinfo.com/ci/content/story/1567607.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1567607.html?ex_cid=OTC-RSS",
+    "https://www.prothomalo.com/world/usa/5epd5rdjpr",
+    "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
+    "https://sports.yahoo.com/nba/articles/thunder-vs-hornets-live-updates-230050106.html"
   ],
   "indices": {
-    "national": 0,
-    "international": 3,
-    "sports": 3
+    "national": 1,
+    "international": 5,
+    "sports": 5
   }
 }
