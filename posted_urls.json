@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/articles/c6wy0qj7w5zqo?at_medium=RSS&at_campaign=rss",
-    "https://www.cricinfo.com/ci/content/story/1563497.html?ex_cid=OTC-RSS",
-    "https://www.tbsnews.net/sports/sarfaraz-blames-another-batting-collapse-loss",
     "https://www.cnn.com/collections/intl-trump-040223/",
     "https://sports.yahoo.com/articles/cooper-dileva-kicks-field-goal-064640534.html",
     "https://www.prothomalo.com/entertainment/hollywood/ez5m5emo0r",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/7871190/2026/12/17/boise-state-vs-texas-stream-how-to-watch-dec-19/",
     "https://www.prothomalo.com/bangladesh/capital/liyoqbx5eq",
     "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
-    "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS",
+    "https://www.bbc.com/bengali/articles/cwdd11e24nd3o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+    "https://sports.yahoo.com/fantasy/article/week-15-yahoo-fantasy-x-arena-club-slab-packs-playoffs-are-here-chase-josh-allen-caleb-williams-and-chris-olave-010129312.html"
   ],
   "indices": {
-    "national": 1,
-    "international": 3,
-    "sports": 3
+    "national": 2,
+    "international": 5,
+    "sports": 5
   }
 }
