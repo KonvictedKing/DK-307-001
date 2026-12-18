@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.theguardian.com/news/2026/nov/22/bank-of-england-directors-illegally-profited-enslavement-cuba",
-    "https://www.nytimes.com/athletic/live-blogs/liverpool-vs-manchester-united-live-updates-premier-league-score-result-pochettino/NsoOSY82vNlz/",
-    "https://www.tbsnews.net/sports/rohit-ton-guides-india-seventh-straight-wc-win-over-pakistan",
     "https://www.aljazeera.com/video/newsfeed/2026/11/22/india-pakistan-cricket-rivalry-brings-world-cup-atmosphere-to-qatar?traffic_source=rss",
     "https://www.cricinfo.com/ci/content/story/1563619.html?ex_cid=OTC-RSS",
     "https://www.prothomalo.com/bangladesh/capital/gz8ew395g2",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/football/news/12040/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
     "https://www.prothomalo.com/bangladesh/district/pton0up7ba",
     "https://www.cnn.com/collections/intl-trump-040223/",
-    "https://www.nytimes.com/athletic/7868443/2026/12/18/weekly-mens-football-news-quiz-messis-mvps-masked-celebrations-most-injured-team/"
+    "https://www.nytimes.com/athletic/7868443/2026/12/18/weekly-mens-football-news-quiz-messis-mvps-masked-celebrations-most-injured-team/",
+    "https://www.bbc.com/bengali/articles/c62e88mky40no?at_medium=RSS&at_campaign=rss",
+    "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+    "https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 1,
-    "international": 2,
-    "sports": 2
+    "national": 2,
+    "international": 3,
+    "sports": 3
   }
 }
