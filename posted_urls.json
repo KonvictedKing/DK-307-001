@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/11/22/world/canada/canada-boreal-forest-degradation-deforestation-logging.html",
-    "https://www.nytimes.com/athletic/live-blogs/vikings-vs-49ers-live-score-updates-nfl-snf-result/JeFIn0eQodKL/",
-    "https://www.prothomalo.com/bangladesh/district/m9y9rvb5k8",
     "https://www.theguardian.com/world/2026/nov/22/blast-russian-ship-suspected-drone-attack-benghazi-libya",
     "https://www.cricinfo.com/ci/content/story/1563667.html?ex_cid=OTC-RSS",
     "https://www.bbc.co.uk/bengali/live/c39w9g5994x4t?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/cricket/news/12040/13625317/england-build-massive-lead-over-south-africa-as-pace-attack-fires-on-day-two-of-first-test-in-johannesburg",
     "https://www.bbc.com/bengali/articles/cmkgkkkkpnkvo?at_medium=RSS&at_campaign=rss",
     "https://cnn.it/411KYN7",
-    "https://www.nytimes.com/athletic/7819891/2026/12/18/lauren-macuga-alpine-skiing-olympics-world-cup-lindsey-vonn/"
+    "https://www.nytimes.com/athletic/7819891/2026/12/18/lauren-macuga-alpine-skiing-olympics-world-cup-lindsey-vonn/",
+    "https://www.tbsnews.net/sports/proteas-thrash-afghans-grab-first-win",
+    "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
+    "https://www.cricinfo.com/ci/content/story/1567607.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 2,
-    "international": 2,
-    "sports": 2
+    "national": 0,
+    "international": 3,
+    "sports": 3
   }
 }
