@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://cnn.it/411KYN7",
-    "https://www.skysports.com/golf/news/12040/13615327/pga-tour-rasmus-hojgaard-shares-lead-at-weather-affected-rsm-classic-as-fedexcup-fall-finale-heads-to-monday-finish",
-    "https://www.tbsnews.net/sports/proteas-thrash-afghans-grab-first-win",
     "https://www.nytimes.com/2026/11/22/world/canada/canada-boreal-forest-degradation-deforestation-logging.html",
     "https://www.nytimes.com/athletic/live-blogs/vikings-vs-49ers-live-score-updates-nfl-snf-result/JeFIn0eQodKL/",
     "https://www.prothomalo.com/bangladesh/district/m9y9rvb5k8",
@@ -349,11 +346,14 @@
     "https://sports.yahoo.com/nfl/articles/tom-pelissero-says-hes-told-142200960.html",
     "https://www.prothomalo.com/bangladesh/yjzlg7wlhn",
     "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/cricket/news/12040/13625317/england-build-massive-lead-over-south-africa-as-pace-attack-fires-on-day-two-of-first-test-in-johannesburg"
+    "https://www.skysports.com/cricket/news/12040/13625317/england-build-massive-lead-over-south-africa-as-pace-attack-fires-on-day-two-of-first-test-in-johannesburg",
+    "https://www.bbc.com/bengali/articles/cmkgkkkkpnkvo?at_medium=RSS&at_campaign=rss",
+    "https://cnn.it/411KYN7",
+    "https://www.nytimes.com/athletic/7819891/2026/12/18/lauren-macuga-alpine-skiing-olympics-world-cup-lindsey-vonn/"
   ],
   "indices": {
-    "national": 1,
-    "international": 1,
-    "sports": 0
+    "national": 2,
+    "international": 2,
+    "sports": 2
   }
 }
