@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/darts/news/12040/13616018/players-championship-finals-2026-schedule-and-order-of-play-as-gerwyn-price-eyes-another-major-title-in-minehead",
-    "https://www.bbc.co.uk/bengali/live/cq8e06z7l7l9t?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/videos/weather/2023/04/02/little-rock-arkansas-tornado-man-inside-van-cnntmw-vpx.cnn",
     "https://www.nytimes.com/athletic/live-blogs/arsenal-vs-dortmund-live-updates-champions-league-score-result/DN8cQ14tcf1n/",
     "https://www.prothomalo.com/world/middle-east/rxrxl8s938",
@@ -349,11 +346,14 @@
     "https://sports.yahoo.com/cricket/articles/dodgy-youtube-stream-sonny-baker-083400059.html",
     "https://www.bbc.com/bengali/articles/c8p3v3xl47xpo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/football/leeds-united-vs-fulham/live/559599"
+    "https://www.skysports.com/football/leeds-united-vs-fulham/live/559599",
+    "https://www.prothomalo.com/bangladesh/district/b44uv01xn0",
+    "https://edition.cnn.com/webview/europe/live-news/russia-ukraine-war-news-04-03-23/index.html",
+    "https://www.nytimes.com/athletic/live-blogs/premier-league-live-updates-scores-news-results/ijJpCCPbOhsp/"
   ],
   "indices": {
-    "national": 2,
-    "international": 1,
-    "sports": 0
+    "national": 1,
+    "international": 2,
+    "sports": 2
   }
 }
