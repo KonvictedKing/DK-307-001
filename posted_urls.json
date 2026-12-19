@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/11/23/world/middleeast/netanyahu-israel-iran.html",
-    "https://www.cricinfo.com/ci/content/story/1563733.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/cq742nggglzno?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/11/24/why-s-korea-issued-air-raid-alert-after-russian-jets-flew-near-its-airspace?traffic_source=rss",
     "https://sports.yahoo.com/articles/augsburg-boss-manuel-baum-handed-105000512.html",
     "https://www.prothomalo.com/sports/cricket/ox1cixdfiy",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/indiana-vs-byu-live-updates-college-football-playoff-score-result/GHdSEJWJjcic/",
     "https://www.bbc.com/bengali/articles/cq4gnnl45kjxo?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
-    "https://www.cricinfo.com/ci/content/story/1567624.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1567624.html?ex_cid=OTC-RSS",
+    "https://www.bondhushava.com/activities/40ytbwocx9",
+    "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
+    "https://sports.yahoo.com/cricket/articles/dodgy-youtube-stream-sonny-baker-083400059.html"
   ],
   "indices": {
-    "national": 2,
-    "international": 3,
-    "sports": 3
+    "national": 1,
+    "international": 5,
+    "sports": 5
   }
 }
