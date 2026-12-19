@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/videos/weather/2023/04/02/little-rock-arkansas-tornado-man-inside-van-cnntmw-vpx.cnn",
-    "https://www.nytimes.com/athletic/live-blogs/arsenal-vs-dortmund-live-updates-champions-league-score-result/DN8cQ14tcf1n/",
-    "https://www.prothomalo.com/world/middle-east/rxrxl8s938",
     "https://www.nytimes.com/2026/11/24/world/middleeast/iraq-prime-minister-kurdistan-control.html",
     "https://www.cricinfo.com/ci/content/story/1563809.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/cxj05mz141m8o?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/football/leeds-united-vs-fulham/live/559599",
     "https://www.prothomalo.com/bangladesh/district/b44uv01xn0",
     "https://edition.cnn.com/webview/europe/live-news/russia-ukraine-war-news-04-03-23/index.html",
-    "https://www.nytimes.com/athletic/live-blogs/premier-league-live-updates-scores-news-results/ijJpCCPbOhsp/"
+    "https://www.nytimes.com/athletic/live-blogs/premier-league-live-updates-scores-news-results/ijJpCCPbOhsp/",
+    "https://www.bbc.com/bengali/articles/cm5y1yp5pyeeo?at_medium=RSS&at_campaign=rss",
+    "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+    "https://www.cricinfo.com/ci/content/story/1567729.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 1,
-    "international": 2,
-    "sports": 2
+    "national": 2,
+    "international": 3,
+    "sports": 3
   }
 }
