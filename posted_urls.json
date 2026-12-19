@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/articles/cmx27g533zwyo?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-    "https://www.bbc.co.uk/bengali/live/c3rrgqqr0dk1t?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/videos/world/2023/04/02/russian-military-blogger-vladlen-tatarsky-killed-cafe-explosion-chance-vpx.cnn",
     "https://www.nytimes.com/athletic/live-blogs/minnesota-wild-results-season/y2Xyq3gsFEog/",
     "https://www.prothomalo.com/sports/football/slk3mhthkp",
@@ -349,11 +346,14 @@
     "https://sports.yahoo.com/mlb/articles/miguel-cabrera-tops-marlins-venezuelan-184800461.html",
     "https://www.bbc.com/bengali/articles/cm20q2g62envo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600"
+    "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
+    "https://www.prothomalo.com/bangladesh/crime/8iai72hrde",
+    "https://www.cnn.com/videos/weather/2023/04/02/little-rock-arkansas-tornado-man-inside-van-cnntmw-vpx.cnn",
+    "https://www.nytimes.com/athletic/live-blogs/boise-state-vs-texas-live-updates-college-football-playoff-score-result/Ue1hvfcRlYkZ/"
   ],
   "indices": {
-    "national": 2,
-    "international": 1,
-    "sports": 0
+    "national": 1,
+    "international": 2,
+    "sports": 2
   }
 }
