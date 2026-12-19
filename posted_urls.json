@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/video/newsfeed/2026/11/25/israeli-strike-kills-four-people-in-gaza?traffic_source=rss",
-    "https://sports.yahoo.com/nba/articles/anthony-davis-trade-rumors-raptors-044453467.html",
-    "https://www.prothomalo.com/business/industry/poshaakshrmikder-mjuri-kon-gredde-kt-baadd-l",
     "https://www.bbc.co.uk/news/articles/cmx27g533zwyo?at_medium=RSS&at_campaign=rss",
     "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "https://www.bbc.co.uk/bengali/live/c3rrgqqr0dk1t?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1567729.html?ex_cid=OTC-RSS",
     "https://www.prothomalo.com/video/bangladesh/jpuh3gbm0m",
     "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
-    "https://sports.yahoo.com/mlb/articles/miguel-cabrera-tops-marlins-venezuelan-184800461.html"
+    "https://sports.yahoo.com/mlb/articles/miguel-cabrera-tops-marlins-venezuelan-184800461.html",
+    "https://www.bbc.com/bengali/articles/cm20q2g62envo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600"
   ],
   "indices": {
-    "national": 1,
-    "international": 5,
-    "sports": 5
+    "national": 2,
+    "international": 1,
+    "sports": 0
   }
 }
