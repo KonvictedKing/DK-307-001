@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/11/24/world/middleeast/iraq-prime-minister-kurdistan-control.html",
-    "https://www.cricinfo.com/ci/content/story/1563809.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/cxj05mz141m8o?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/11/25/israeli-strike-kills-four-people-in-gaza?traffic_source=rss",
     "https://sports.yahoo.com/nba/articles/anthony-davis-trade-rumors-raptors-044453467.html",
     "https://www.prothomalo.com/business/industry/poshaakshrmikder-mjuri-kon-gredde-kt-baadd-l",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/premier-league-live-updates-scores-news-results/ijJpCCPbOhsp/",
     "https://www.bbc.com/bengali/articles/cm5y1yp5pyeeo?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-    "https://www.cricinfo.com/ci/content/story/1567729.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1567729.html?ex_cid=OTC-RSS",
+    "https://www.prothomalo.com/video/bangladesh/jpuh3gbm0m",
+    "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+    "https://sports.yahoo.com/mlb/articles/miguel-cabrera-tops-marlins-venezuelan-184800461.html"
   ],
   "indices": {
-    "national": 2,
-    "international": 3,
-    "sports": 3
+    "national": 1,
+    "international": 5,
+    "sports": 5
   }
 }
