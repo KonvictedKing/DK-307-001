@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/news/2026/11/24/why-s-korea-issued-air-raid-alert-after-russian-jets-flew-near-its-airspace?traffic_source=rss",
-    "https://sports.yahoo.com/articles/augsburg-boss-manuel-baum-handed-105000512.html",
-    "https://www.prothomalo.com/sports/cricket/ox1cixdfiy",
     "https://www.bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&at_campaign=rss",
     "https://www.skysports.com/darts/news/12040/13616018/players-championship-finals-2026-schedule-and-order-of-play-as-gerwyn-price-eyes-another-major-title-in-minehead",
     "https://www.bbc.co.uk/bengali/live/cq8e06z7l7l9t?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1567624.html?ex_cid=OTC-RSS",
     "https://www.bondhushava.com/activities/40ytbwocx9",
     "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
-    "https://sports.yahoo.com/cricket/articles/dodgy-youtube-stream-sonny-baker-083400059.html"
+    "https://sports.yahoo.com/cricket/articles/dodgy-youtube-stream-sonny-baker-083400059.html",
+    "https://www.bbc.com/bengali/articles/c8p3v3xl47xpo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/football/leeds-united-vs-fulham/live/559599"
   ],
   "indices": {
-    "national": 1,
-    "international": 5,
-    "sports": 5
+    "national": 2,
+    "international": 1,
+    "sports": 0
   }
 }
