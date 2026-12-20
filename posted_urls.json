@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/videos/cq808d704m22o?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/football/torreense-vs-celtic/report/577828",
-    "https://www.bbc.com/bengali/articles/c6x29v8n299jo?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/2023/04/03/investing/china-renaissance-delays-results-missing-ceo-intl-hnk/index.html",
     "https://www.nytimes.com/athletic/live-blogs/chiefs-vs-bills-live-score-updates-nfl-thanksgiving-result/aFRcHisy7sku/",
     "https://www.prothomalo.com/world/usa/6jv8plc77n",
@@ -349,11 +346,14 @@
     "https://sports.yahoo.com/nfl/articles/jaguars-reveal-road-uniforms-matchup-134710825.html",
     "https://www.bbc.com/bengali/articles/cwx22yne85y2o?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/football/news/12040/13626222/rangers-are-the-team-to-beat-in-scottish-premiership-title-race-says-chris-sutton"
+    "https://www.skysports.com/football/news/12040/13626222/rangers-are-the-team-to-beat-in-scottish-premiership-title-race-says-chris-sutton",
+    "https://www.prothomalo.com/sports/football/mtz2ll2mel",
+    "https://www.cnn.com/collections/intl-ukraine-030423/",
+    "https://www.nytimes.com/athletic/live-blogs/nfl-week-15-scores-live-updates-standings-injuries-highlights/1UG42uaNzIx0/"
   ],
   "indices": {
-    "national": 2,
-    "international": 1,
-    "sports": 0
+    "national": 1,
+    "international": 2,
+    "sports": 2
   }
 }
