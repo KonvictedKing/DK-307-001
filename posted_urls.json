@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/news/liveblog/2026/11/26/iran-war-live-explosion-rocks-sanaa-missiles-intercepted-over-riyadh?traffic_source=rss",
-    "https://sports.yahoo.com/soccer/articles/divots-howlers-bad-decisions-dissecting-002307016.html",
-    "https://www.prothomalo.com/bangladesh/f9xj9qt6s9",
     "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
     "https://www.skysports.com/rugby-union/news/12040/13616429/nations-championship-steve-borthwick-targets-world-cup-preparation-against-all-blacks-as-andy-farrell-plays-down-irelands-title-credentials",
     "https://www.bbc.co.uk/bengali/live/cw24ezpl700dt?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1567723.html?ex_cid=OTC-RSS",
     "https://www.prothomalo.com/entertainment/tv/okbui8o2tn",
     "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
-    "https://sports.yahoo.com/womens-college-basketball/article/players-era-showcase-texas-escapes-late-duke-comeback-behind-37-points-from-madison-booker-012447897.html"
+    "https://sports.yahoo.com/womens-college-basketball/article/players-era-showcase-texas-escapes-late-duke-comeback-behind-37-points-from-madison-booker-012447897.html",
+    "https://www.bbc.co.uk/bengali/live/cv5y1yy5kk96t?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/darts/news/12040/13624852/luke-littler-admits-i-need-to-get-winning-feeling-back-at-world-darts-championship-ahead-of-second-round-match-against-adam-sevada"
   ],
   "indices": {
-    "national": 1,
-    "international": 5,
-    "sports": 5
+    "national": 2,
+    "international": 1,
+    "sports": 0
   }
 }
