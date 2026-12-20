@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/2023/04/03/investing/china-renaissance-delays-results-missing-ceo-intl-hnk/index.html",
-    "https://www.nytimes.com/athletic/live-blogs/chiefs-vs-bills-live-score-updates-nfl-thanksgiving-result/aFRcHisy7sku/",
-    "https://www.prothomalo.com/world/usa/6jv8plc77n",
     "https://www.nytimes.com/2026/11/26/world/europe/europe-preppers-survivalists-cyberattacks-threats.html",
     "https://www.cricinfo.com/ci/content/story/1564361.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/ck8dv65y12rgo?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/football/news/12040/13626222/rangers-are-the-team-to-beat-in-scottish-premiership-title-race-says-chris-sutton",
     "https://www.prothomalo.com/sports/football/mtz2ll2mel",
     "https://www.cnn.com/collections/intl-ukraine-030423/",
-    "https://www.nytimes.com/athletic/live-blogs/nfl-week-15-scores-live-updates-standings-injuries-highlights/1UG42uaNzIx0/"
+    "https://www.nytimes.com/athletic/live-blogs/nfl-week-15-scores-live-updates-standings-injuries-highlights/1UG42uaNzIx0/",
+    "https://www.bbc.com/bengali/articles/cr20v0z0p1geo?at_medium=RSS&at_campaign=rss",
+    "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+    "https://www.cricinfo.com/ci/content/story/1567838.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 1,
-    "international": 2,
-    "sports": 2
+    "national": 2,
+    "international": 3,
+    "sports": 3
   }
 }
