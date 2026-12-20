@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/videos/world/2023/04/02/russian-military-blogger-vladlen-tatarsky-killed-cafe-explosion-chance-vpx.cnn",
-    "https://www.nytimes.com/athletic/live-blogs/minnesota-wild-results-season/y2Xyq3gsFEog/",
-    "https://www.prothomalo.com/sports/football/slk3mhthkp",
     "https://www.nytimes.com/2026/11/25/world/africa/maritius-stray-dogs.html",
     "https://www.cricinfo.com/ci/content/story/1563848.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/c920xrpd3jvro?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
     "https://www.prothomalo.com/bangladesh/crime/8iai72hrde",
     "https://www.cnn.com/videos/weather/2023/04/02/little-rock-arkansas-tornado-man-inside-van-cnntmw-vpx.cnn",
-    "https://www.nytimes.com/athletic/live-blogs/boise-state-vs-texas-live-updates-college-football-playoff-score-result/Ue1hvfcRlYkZ/"
+    "https://www.nytimes.com/athletic/live-blogs/boise-state-vs-texas-live-updates-college-football-playoff-score-result/Ue1hvfcRlYkZ/",
+    "https://www.bbc.com/bengali/articles/cke898282jp1o?at_medium=RSS&at_campaign=rss",
+    "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+    "https://www.cricinfo.com/ci/content/story/1567723.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 1,
-    "international": 2,
-    "sports": 2
+    "national": 2,
+    "international": 3,
+    "sports": 3
   }
 }
