@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/rugby-union/news/12040/13616429/nations-championship-steve-borthwick-targets-world-cup-preparation-against-all-blacks-as-andy-farrell-plays-down-irelands-title-credentials",
-    "https://www.bbc.co.uk/bengali/live/cw24ezpl700dt?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/collections/intl-ukraine-030423/",
     "https://www.nytimes.com/athletic/7812128/2026/11/26/alexander-zverev-lawsuit-statement-domestic-abuse-allegations/",
     "https://www.prothomalo.com/video/bangladesh/jcqdglpkaa",
@@ -349,11 +346,14 @@
     "https://sports.yahoo.com/womens-college-basketball/article/players-era-showcase-texas-escapes-late-duke-comeback-behind-37-points-from-madison-booker-012447897.html",
     "https://www.bbc.co.uk/bengali/live/cv5y1yy5kk96t?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/darts/news/12040/13624852/luke-littler-admits-i-need-to-get-winning-feeling-back-at-world-darts-championship-ahead-of-second-round-match-against-adam-sevada"
+    "https://www.skysports.com/darts/news/12040/13624852/luke-littler-admits-i-need-to-get-winning-feeling-back-at-world-darts-championship-ahead-of-second-round-match-against-adam-sevada",
+    "https://www.haal.fashion/celeb/look/pxo0komaq1",
+    "https://www.cnn.com/videos/world/2023/04/02/russian-military-blogger-vladlen-tatarsky-killed-cafe-explosion-chance-vpx.cnn",
+    "https://www.nytimes.com/athletic/7876160/2026/12/20/college-football-national-title-odds-georgia-notre-dame/"
   ],
   "indices": {
-    "national": 2,
-    "international": 1,
-    "sports": 0
+    "national": 1,
+    "international": 2,
+    "sports": 2
   }
 }
