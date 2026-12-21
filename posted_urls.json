@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/2023/04/03/politics/chinese-spy-balloon/index.html",
-    "https://www.nytimes.com/athletic/live-blogs/broncos-vs-steelers-live-score-updates-nfl-black-friday-result/7LGdh6S0bhMN/",
-    "https://www.prothomalo.com/world/asia/mz73e7zbwn",
     "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
     "https://www.cricinfo.com/ci/content/story/1564482.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/c6kgde905zeeo?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/football/news/12040/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
     "https://www.prothomalo.com/bangladesh/district/9xoy5b528i",
     "https://www.cnn.com/2023/04/03/investing/china-renaissance-delays-results-missing-ceo-intl-hnk/index.html",
-    "https://www.nytimes.com/athletic/7880132/2026/12/21/how-to-watch-nfl-week-16-2026-tv-streaming/"
+    "https://www.nytimes.com/athletic/7880132/2026/12/21/how-to-watch-nfl-week-16-2026-tv-streaming/",
+    "https://www.bbc.com/bengali/articles/ckm22ned7em0o?at_medium=RSS&at_campaign=rss",
+    "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
+    "https://www.cricinfo.com/ci/content/story/1567849.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 1,
-    "international": 2,
-    "sports": 2
+    "national": 2,
+    "international": 3,
+    "sports": 3
   }
 }
