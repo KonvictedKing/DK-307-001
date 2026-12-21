@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
-    "https://www.cricinfo.com/ci/content/story/1564482.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/c6kgde905zeeo?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/11/28/parts-of-us-clean-up-after-thanksgiving-storm-lashes-east-coast?traffic_source=rss",
     "https://sports.yahoo.com/mens-college-basketball/articles/mick-cronin-hyped-bruins-bounce-035130585.html",
     "https://www.prothomalo.com/opinion/column/88qb02s13t",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/7880132/2026/12/21/how-to-watch-nfl-week-16-2026-tv-streaming/",
     "https://www.bbc.com/bengali/articles/ckm22ned7em0o?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
-    "https://www.cricinfo.com/ci/content/story/1567849.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1567849.html?ex_cid=OTC-RSS",
+    "https://www.prothomalo.com/bangladesh/x15k8getk6",
+    "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
+    "https://sports.yahoo.com/general/articles/must-crucial-just-another-series-190200805.html"
   ],
   "indices": {
-    "national": 2,
-    "international": 3,
-    "sports": 3
+    "national": 1,
+    "international": 5,
+    "sports": 5
   }
 }
