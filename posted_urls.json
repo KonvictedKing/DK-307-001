@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/11/26/world/europe/europe-preppers-survivalists-cyberattacks-threats.html",
-    "https://www.cricinfo.com/ci/content/story/1564361.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/ck8dv65y12rgo?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/sports/2026/11/27/european-football-violence-fuels-concern-as-marseille-far-right-claim-made?traffic_source=rss",
     "https://sports.yahoo.com/nhl/articles/bruins-black-friday-game-carries-122432107.html",
     "https://www.prothomalo.com/sports/cricket/w8ywdhbq5k",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/nfl-week-15-scores-live-updates-standings-injuries-highlights/1UG42uaNzIx0/",
     "https://www.bbc.com/bengali/articles/cr20v0z0p1geo?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-    "https://www.cricinfo.com/ci/content/story/1567838.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1567838.html?ex_cid=OTC-RSS",
+    "https://www.prothomalo.com/world/india/8ly8bsuz6o",
+    "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+    "https://sports.yahoo.com/nfl/articles/jaguars-vs-texans-good-bad-020536755.html"
   ],
   "indices": {
-    "national": 2,
-    "international": 3,
-    "sports": 3
+    "national": 1,
+    "international": 5,
+    "sports": 5
   }
 }
