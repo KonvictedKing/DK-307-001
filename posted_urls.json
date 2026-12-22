@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/11/28/world/middleeast/freed-from-a-notorious-syrian-prison-but-still-trapped-by-its-terror.html",
-    "https://www.cricinfo.com/ci/content/story/1564554.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/cqm2jzyrglkyo?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
     "https://sports.yahoo.com/mens-college-basketball/articles/louisville-vs-creighton-preview-205222781.html",
     "https://www.prothomalo.com/bangladesh/crime/wiu6nldst4",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/patriots-vs-chiefs-live-score-updates-nfl-mnf-result/oWNSJ59h0YZN/",
     "https://www.bbc.com/bengali/articles/c6pvvy3049m7o?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-    "https://www.cricinfo.com/ci/content/story/1567932.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1567932.html?ex_cid=OTC-RSS",
+    "https://www.prothomalo.com/chakri/chakri-news/bkcj9zholx",
+    "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
+    "https://sports.yahoo.com/soccer/articles/tend-very-critical-former-real-085029756.html"
   ],
   "indices": {
-    "national": 2,
-    "international": 3,
-    "sports": 3
+    "national": 1,
+    "international": 5,
+    "sports": 5
   }
 }
