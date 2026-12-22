@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/2023/04/04/asia/tsai-ing-wen-taiwan-mccarthy-meeting-analysis-intl-hnk/index.html",
-    "https://www.nytimes.com/athletic/live-blogs/manchester-united-vs-brentford-live-updates-premier-league-score-result/iUjPbZaihzgA/",
-    "https://www.prothomalo.com/bangladesh/district/oxhmbhduj7",
     "https://www.nytimes.com/2026/11/28/world/middleeast/freed-from-a-notorious-syrian-prison-but-still-trapped-by-its-terror.html",
     "https://www.cricinfo.com/ci/content/story/1564554.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/cqm2jzyrglkyo?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/darts/live-blog/12040/13626026/world-darts-championship-rob-cross-archie-self-luke-humphries-and-nathan-aspinall-all-in-second-round-action-at-alexandra-palace",
     "https://www.prothomalo.com/entertainment/song/v2gd682xhx",
     "https://www.cnn.com/2023/04/03/politics/chinese-spy-balloon/index.html",
-    "https://www.nytimes.com/athletic/live-blogs/patriots-vs-chiefs-live-score-updates-nfl-mnf-result/oWNSJ59h0YZN/"
+    "https://www.nytimes.com/athletic/live-blogs/patriots-vs-chiefs-live-score-updates-nfl-mnf-result/oWNSJ59h0YZN/",
+    "https://www.bbc.com/bengali/articles/c6pvvy3049m7o?at_medium=RSS&at_campaign=rss",
+    "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+    "https://www.cricinfo.com/ci/content/story/1567932.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 1,
-    "international": 2,
-    "sports": 2
+    "national": 2,
+    "international": 3,
+    "sports": 3
   }
 }
