@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
-    "https://www.cricinfo.com/ci/content/story/1564588.html?ex_cid=OTC-RSS",
-    "https://www.bbc.co.uk/bengali/live/c6vg2vx3kdrkt?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
     "https://sports.yahoo.com/soccer/articles/where-watch-indiana-vs-washington-102002347.html",
     "https://www.prothomalo.com/bangladesh/crime/ad4yx78sca",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/7883854/2026/12/22/central-michigan-vs-arkansas-stream-how-to-watch-dec-22/",
     "https://www.bbc.com/bengali/articles/cm5yyjd874yqo?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-    "https://www.cricinfo.com/ci/content/story/1568073.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1568073.html?ex_cid=OTC-RSS",
+    "https://www.prothomalo.com/world/india/pcb3zmth5k",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+    "https://sports.yahoo.com/nfl/articles/steelers-reportedly-big-decision-mike-215530646.html"
   ],
   "indices": {
-    "national": 2,
-    "international": 3,
-    "sports": 3
+    "national": 1,
+    "international": 5,
+    "sports": 5
   }
 }
