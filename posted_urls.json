@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
-    "https://sports.yahoo.com/mens-college-basketball/articles/louisville-vs-creighton-preview-205222781.html",
-    "https://www.prothomalo.com/bangladesh/crime/wiu6nldst4",
     "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
     "https://www.skysports.com/nfl/live-blog/12040/13572639/nfl-news-trades-injuries-and-rumours-latest-updates-and-highlights-from-2026-pre-season-regular-season-playoffs-and-super-bowl",
     "https://www.bbc.com/bengali/articles/c5x2wxv88vrpo?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1567932.html?ex_cid=OTC-RSS",
     "https://www.prothomalo.com/chakri/chakri-news/bkcj9zholx",
     "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
-    "https://sports.yahoo.com/soccer/articles/tend-very-critical-former-real-085029756.html"
+    "https://sports.yahoo.com/soccer/articles/tend-very-critical-former-real-085029756.html",
+    "https://www.bbc.co.uk/bengali/live/c30rr8q9v71et?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/tennis/news/12040/13626692/jack-draper-enters-australian-open-qualifying-as-former-british-no-1-eyes-return-from-long-injury-layoff-in-2027s-first-grand-slam"
   ],
   "indices": {
-    "national": 1,
-    "international": 5,
-    "sports": 5
+    "national": 2,
+    "international": 1,
+    "sports": 0
   }
 }
