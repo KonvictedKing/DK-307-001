@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
-    "https://www.cricinfo.com/ci/content/story/1564696.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/cm8x0rxygqy0o?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss",
     "https://sports.yahoo.com/nfl/articles/nfl-world-reacts-falcons-28-015108722.html",
     "https://www.prothomalo.com/photo/bangladesh/f9ta0mc2ko",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/nba-news-scores-schedule-christmas-games-2026/0Qy7oFukjeL5/",
     "https://www.bbc.com/bengali/articles/cvlyyzew4klyo?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
-    "https://www.cricinfo.com/ci/content/story/1568086.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1568086.html?ex_cid=OTC-RSS",
+    "https://www.prothomalo.com/entertainment/bollywood/3dgdgvuxmk",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+    "https://sports.yahoo.com/nfl/articles/eagles-quarterback-joe-milton-iii-100838683.html"
   ],
   "indices": {
-    "national": 2,
-    "international": 3,
-    "sports": 3
+    "national": 1,
+    "international": 5,
+    "sports": 5
   }
 }
