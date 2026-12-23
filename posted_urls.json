@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
-    "https://www.cricinfo.com/ci/content/story/1564766.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/cmlydk32l7ylo?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/12/1/lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister?traffic_source=rss",
     "https://sports.yahoo.com/nba/articles/joe-freeman-3-takeaways-trail-023831263.html",
     "https://www.prothomalo.com/bangladesh/crime/5i6e6dwm47",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/7886003/2026/12/23/cooper-flagg-assists-playmaking-nba/",
     "https://www.bbc.com/bengali/articles/cmkggv81qx5do?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
-    "https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS",
+    "https://www.prothomalo.com/bangladesh/85iof4t86u",
+    "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+    "https://sports.yahoo.com/nfl/articles/seahawks-og-quenton-nelson-returns-225257863.html"
   ],
   "indices": {
-    "national": 2,
-    "international": 3,
-    "sports": 3
+    "national": 1,
+    "international": 5,
+    "sports": 5
   }
 }
