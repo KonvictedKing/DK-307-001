@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/tennis/news/12040/13618156/davis-cup-tennis-carlos-alcaraz-and-spain-defeated-by-lorenzo-musetti-and-italy-in-front-of-joyous-bologna-supporters",
-    "https://www.bbc.co.uk/bengali/live/cjkgk42e37rlt?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/2023/04/03/business/hsbc-spin-off-hk-shareholder-meeting-intl-hnk/index.html",
     "https://www.nytimes.com/athletic/live-blogs/premier-league-news-reaction-live-updates/ytCQctSTNYl6/",
     "https://www.prothomalo.com/bangladesh/cp027pbvlf",
@@ -349,11 +346,14 @@
     "https://sports.yahoo.com/nfl/articles/eagles-quarterback-joe-milton-iii-100838683.html",
     "https://www.bbc.co.uk/bengali/live/cmq55e6j9zw6t?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/rugby-union/news/12040/13622278/british-and-irish-lions-sky-sports-secures-rights-to-2027-howden-womens-and-2029-mens-tours-of-new-zealand"
+    "https://www.skysports.com/rugby-union/news/12040/13622278/british-and-irish-lions-sky-sports-secures-rights-to-2027-howden-womens-and-2029-mens-tours-of-new-zealand",
+    "https://www.prothomalo.com/bangladesh/district/bfkgvmnjlg",
+    "https://www.cnn.com/2023/04/03/world/artemis-2-astronaut-crew-scn/index.html",
+    "https://www.nytimes.com/athletic/7886003/2026/12/23/cooper-flagg-assists-playmaking-nba/"
   ],
   "indices": {
-    "national": 2,
-    "international": 1,
-    "sports": 0
+    "national": 1,
+    "international": 2,
+    "sports": 2
   }
 }
