@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/2023/04/03/business/hsbc-spin-off-hk-shareholder-meeting-intl-hnk/index.html",
-    "https://www.nytimes.com/athletic/live-blogs/premier-league-news-reaction-live-updates/ytCQctSTNYl6/",
-    "https://www.prothomalo.com/bangladesh/cp027pbvlf",
     "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
     "https://www.cricinfo.com/ci/content/story/1564766.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/cmlydk32l7ylo?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/rugby-union/news/12040/13622278/british-and-irish-lions-sky-sports-secures-rights-to-2027-howden-womens-and-2029-mens-tours-of-new-zealand",
     "https://www.prothomalo.com/bangladesh/district/bfkgvmnjlg",
     "https://www.cnn.com/2023/04/03/world/artemis-2-astronaut-crew-scn/index.html",
-    "https://www.nytimes.com/athletic/7886003/2026/12/23/cooper-flagg-assists-playmaking-nba/"
+    "https://www.nytimes.com/athletic/7886003/2026/12/23/cooper-flagg-assists-playmaking-nba/",
+    "https://www.bbc.com/bengali/articles/cmkggv81qx5do?at_medium=RSS&at_campaign=rss",
+    "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+    "https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 1,
-    "international": 2,
-    "sports": 2
+    "national": 2,
+    "international": 3,
+    "sports": 3
   }
 }
