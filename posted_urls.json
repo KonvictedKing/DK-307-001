@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/news/2026/12/1/lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister?traffic_source=rss",
-    "https://sports.yahoo.com/nba/articles/joe-freeman-3-takeaways-trail-023831263.html",
-    "https://www.prothomalo.com/bangladesh/crime/5i6e6dwm47",
     "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
     "https://www.skysports.com/football/live-blog/12040/13210475/west-ham-latest-news",
     "https://www.bbc.co.uk/bengali/live/c3j4r1rwpkrwt?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS",
     "https://www.prothomalo.com/bangladesh/85iof4t86u",
     "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
-    "https://sports.yahoo.com/nfl/articles/seahawks-og-quenton-nelson-returns-225257863.html"
+    "https://sports.yahoo.com/nfl/articles/seahawks-og-quenton-nelson-returns-225257863.html",
+    "https://www.bbc.com/bengali/articles/cmwyyex0zr24o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title"
   ],
   "indices": {
-    "national": 1,
-    "international": 5,
-    "sports": 5
+    "national": 2,
+    "international": 1,
+    "sports": 0
   }
 }
