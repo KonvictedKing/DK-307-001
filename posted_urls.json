@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
-    "https://www.cricinfo.com/ci/content/story/1565313.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/cqvg2r3vxy3eo?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
     "https://sports.yahoo.com/nfl/articles/jerry-jones-commits-brian-schottenheimer-164523323.html",
     "https://nagorik.prothomalo.com/ayojon/ac7xp9gisv",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/7887032/2026/12/23/lebron-james-nike-statement-durant-fbl-investment/",
     "https://www.bbc.com/bengali/articles/cjp335yn3nnko?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
-    "https://www.cricinfo.com/ci/content/story/1568108.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1568108.html?ex_cid=OTC-RSS",
+    "https://www.prothomalo.com/bangladesh/55kdj9rk6w",
+    "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+    "https://sports.yahoo.com/sports-business/articles/final-appeal-against-oxford-stadium-104025922.html"
   ],
   "indices": {
-    "national": 2,
-    "international": 3,
-    "sports": 3
+    "national": 1,
+    "international": 5,
+    "sports": 5
   }
 }
