@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/2023/04/02/europe/french-minister-playboy-cover-intl/index.html",
-    "https://www.nytimes.com/athletic/live-blogs/mlb-lockout-live-updates-free-agency-signings-deadline/cEfiHF9QtKlL/",
-    "https://www.prothomalo.com/world/middle-east/5kwulemtga",
     "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
     "https://www.cricinfo.com/ci/content/story/1565313.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/cqvg2r3vxy3eo?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
     "https://www.prothomalo.com/bangladesh/district/9lotjufcy8",
     "https://www.cnn.com/2023/04/03/business/hsbc-spin-off-hk-shareholder-meeting-intl-hnk/index.html",
-    "https://www.nytimes.com/athletic/7887032/2026/12/23/lebron-james-nike-statement-durant-fbl-investment/"
+    "https://www.nytimes.com/athletic/7887032/2026/12/23/lebron-james-nike-statement-durant-fbl-investment/",
+    "https://www.bbc.com/bengali/articles/cjp335yn3nnko?at_medium=RSS&at_campaign=rss",
+    "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
+    "https://www.cricinfo.com/ci/content/story/1568108.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 1,
-    "international": 2,
-    "sports": 2
+    "national": 2,
+    "international": 3,
+    "sports": 3
   }
 }
