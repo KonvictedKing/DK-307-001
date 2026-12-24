@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest?traffic_source=rss",
-    "https://sports.yahoo.com/nfl/articles/jerry-jones-commits-brian-schottenheimer-164523323.html",
-    "https://nagorik.prothomalo.com/ayojon/ac7xp9gisv",
     "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
     "https://www.skysports.com/football/live-blog/12040/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "https://www.bbc.co.uk/bengali/live/c6evrn9pn3dyt?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1568108.html?ex_cid=OTC-RSS",
     "https://www.prothomalo.com/bangladesh/55kdj9rk6w",
     "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
-    "https://sports.yahoo.com/sports-business/articles/final-appeal-against-oxford-stadium-104025922.html"
+    "https://sports.yahoo.com/sports-business/articles/final-appeal-against-oxford-stadium-104025922.html",
+    "https://www.bbc.co.uk/bengali/live/cm5yyx59ndelt?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours"
   ],
   "indices": {
-    "national": 1,
-    "international": 5,
-    "sports": 5
+    "national": 2,
+    "international": 1,
+    "sports": 0
   }
 }
