@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
-    "https://www.cricinfo.com/ci/content/story/1565595.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/cqj9mrw9prn4o?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial?traffic_source=rss",
     "https://sports.yahoo.com/olympics/articles/secret-weapon-helping-british-athletes-083735441.html",
     "https://www.prothomalo.com/politics/rc2sm8uuq4",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/jake-paul-cedric-doumbe-live-updates-fight-card-time-results/6wIeT3L8DTJu/",
     "https://www.bbc.com/bengali/articles/c64ggp3yjl2yo?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
-    "https://www.cricinfo.com/ci/content/story/1568260.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1568260.html?ex_cid=OTC-RSS",
+    "https://www.prothomalo.com/bangladesh/capital/sdauz0hfbz",
+    "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+    "https://sports.yahoo.com/nfl/articles/todd-monken-excited-see-shedeur-223932743.html"
   ],
   "indices": {
-    "national": 2,
-    "international": 3,
-    "sports": 3
+    "national": 1,
+    "international": 5,
+    "sports": 5
   }
 }
