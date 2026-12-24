@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/videos/world/2023/04/03/finland-prime-minister-sanna-marin-concedes-election-right-wing-party-wins-ovn-intl-ldn-vpx.cnn",
-    "https://www.nytimes.com/athletic/live-blogs/tottenham-vs-fulham-live-updates-premier-league-score-result/gSxf5Fm1vPrr/",
-    "https://www.prothomalo.com/bangladesh/it74xw1e65",
     "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
     "https://www.cricinfo.com/ci/content/story/1565595.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/cqj9mrw9prn4o?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
     "https://nagorik.prothomalo.com/durporobash/e23p6rz7d8",
     "https://www.cnn.com/2023/04/02/europe/french-minister-playboy-cover-intl/index.html",
-    "https://www.nytimes.com/athletic/live-blogs/jake-paul-cedric-doumbe-live-updates-fight-card-time-results/6wIeT3L8DTJu/"
+    "https://www.nytimes.com/athletic/live-blogs/jake-paul-cedric-doumbe-live-updates-fight-card-time-results/6wIeT3L8DTJu/",
+    "https://www.bbc.com/bengali/articles/c64ggp3yjl2yo?at_medium=RSS&at_campaign=rss",
+    "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+    "https://www.cricinfo.com/ci/content/story/1568260.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 1,
-    "international": 2,
-    "sports": 2
+    "national": 2,
+    "international": 3,
+    "sports": 3
   }
 }
