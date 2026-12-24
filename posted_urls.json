@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial?traffic_source=rss",
-    "https://sports.yahoo.com/olympics/articles/secret-weapon-helping-british-athletes-083735441.html",
-    "https://www.prothomalo.com/politics/rc2sm8uuq4",
     "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
     "https://www.skysports.com/f1/news/12040/13619830/abu-dhabi-gp-max-verstappen-fastest-in-first-practice-for-red-bull-as-mercedes-trial-macarena-wing-for-first-time",
     "https://www.bbc.com/bengali/articles/cw4gn06zz4e5o?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1568260.html?ex_cid=OTC-RSS",
     "https://www.prothomalo.com/bangladesh/capital/sdauz0hfbz",
     "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
-    "https://sports.yahoo.com/nfl/articles/todd-monken-excited-see-shedeur-223932743.html"
+    "https://sports.yahoo.com/nfl/articles/todd-monken-excited-see-shedeur-223932743.html",
+    "https://www.bbc.com/bengali/articles/c95yymkmyvxzo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/tennis/news/12040/13627322/jack-draper-british-tennis-player-to-miss-australian-open-as-comeback-from-arm-injury-delayed"
   ],
   "indices": {
-    "national": 1,
-    "international": 5,
-    "sports": 5
+    "national": 2,
+    "international": 1,
+    "sports": 0
   }
 }
