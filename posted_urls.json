@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
-    "https://www.cricinfo.com/ci/content/story/1565682.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/c5pv97pxe1wko?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
     "https://sports.yahoo.com/soccer/articles/rb-leipzig-goalkeeper-vandevoordt-praises-014400601.html",
     "https://www.prothomalo.com/bangladesh/district/0lhona47nn",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/texans-vs-eagles-live-score-updates-nfl-christmas-eve-tnf-result/C9QL2T0HBYyJ/",
     "https://www.bbc.com/bengali/articles/cm200gjlplexo?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
-    "https://www.cricinfo.com/ci/content/story/1568276.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1568276.html?ex_cid=OTC-RSS",
+    "https://www.prothomalo.com/bangladesh/district/jjgstotw4f",
+    "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+    "https://sports.yahoo.com/nba/articles/watch-2026-nba-christmas-day-110000892.html"
   ],
   "indices": {
-    "national": 2,
-    "international": 3,
-    "sports": 3
+    "national": 1,
+    "international": 5,
+    "sports": 5
   }
 }
