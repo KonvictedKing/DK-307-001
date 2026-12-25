@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
-    "https://sports.yahoo.com/soccer/articles/rb-leipzig-goalkeeper-vandevoordt-praises-014400601.html",
-    "https://www.prothomalo.com/bangladesh/district/0lhona47nn",
     "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
     "https://www.skysports.com/boxing/news/12040/13619958/aaron-mckenna-retains-ibf-middleweight-title-with-ease-after-jevgenijs-aleksejevs-tweaks-shoulder-early-on-in-riyadh",
     "https://www.bbc.com/bengali/articles/cw5y138p19klo?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1568276.html?ex_cid=OTC-RSS",
     "https://www.prothomalo.com/bangladesh/district/jjgstotw4f",
     "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
-    "https://sports.yahoo.com/nba/articles/watch-2026-nba-christmas-day-110000892.html"
+    "https://sports.yahoo.com/nba/articles/watch-2026-nba-christmas-day-110000892.html",
+    "https://www.bbc.com/bengali/articles/c6gmmv3zn80do?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
   ],
   "indices": {
-    "national": 1,
-    "international": 5,
-    "sports": 5
+    "national": 2,
+    "international": 1,
+    "sports": 0
   }
 }
