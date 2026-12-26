@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://cnn.it/40OSomK",
-    "https://www.nytimes.com/athletic/live-blogs/nfl-week-13-scores-live-updates-schedule-injuries-highlights/KuQyHxLEsHl4/",
-    "https://www.prothomalo.com/bangladesh/d1u3jk08az",
     "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
     "https://www.cricinfo.com/ci/content/story/1565882.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/c9gkl2r543vgo?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/football/ipswich-town-vs-brentford/live/559610",
     "https://www.prothomalo.com/sports/cricket/6rj1qjxp62",
     "https://www.cnn.com/videos/politics/2023/04/02/john-fetterman-depression-downward-spiral-acostanr-sot-vpx.cnn",
-    "https://www.nytimes.com/athletic/live-blogs/nba-christmas-day-games-schedule-scores-knicks-spurs-heat-celtics-76ers-lakers-thunder-timberwolves-nuggets-warriors/q59CFAVcmiV3/"
+    "https://www.nytimes.com/athletic/live-blogs/nba-christmas-day-games-schedule-scores-knicks-spurs-heat-celtics-76ers-lakers-thunder-timberwolves-nuggets-warriors/q59CFAVcmiV3/",
+    "https://www.bbc.com/bengali/articles/cqdjjg74z7p3o?at_medium=RSS&at_campaign=rss",
+    "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+    "https://www.cricinfo.com/ci/content/story/1568384.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 1,
-    "international": 2,
-    "sports": 2
+    "national": 2,
+    "international": 3,
+    "sports": 3
   }
 }
