@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
-    "https://sports.yahoo.com/nhl/articles/bruins-vs-red-wings-score-170001204.html",
-    "https://www.prothomalo.com/politics/5cvozplk3l",
     "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
     "https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580",
     "https://www.bbc.com/bengali/articles/cqly42v20e85o?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1568323.html?ex_cid=OTC-RSS",
     "https://www.prothomalo.com/bangladesh/excptxy1b2",
     "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-    "https://sports.yahoo.com/nfl/articles/big-game-heartbreak-49ers-beat-230526732.html"
+    "https://sports.yahoo.com/nfl/articles/big-game-heartbreak-49ers-beat-230526732.html",
+    "https://www.bbc.com/bengali/articles/c64gg2lz2l4po?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/football/news/12040/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk"
   ],
   "indices": {
-    "national": 1,
-    "international": 5,
-    "sports": 5
+    "national": 2,
+    "international": 1,
+    "sports": 0
   }
 }
