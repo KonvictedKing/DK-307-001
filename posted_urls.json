@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/football/manchester-united-vs-coventry-city/report/559580",
-    "https://www.bbc.com/bengali/articles/cqly42v20e85o?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/videos/politics/2023/04/02/john-fetterman-depression-downward-spiral-acostanr-sot-vpx.cnn",
     "https://www.nytimes.com/athletic/live-blogs/ucla-vs-indiana-live-score-updates-big-10-championship-game-result/h5Cb5PbdDrva/",
     "https://www.prothomalo.com/entertainment/ott/45e3t2j9zs",
@@ -349,11 +346,14 @@
     "https://sports.yahoo.com/nfl/articles/big-game-heartbreak-49ers-beat-230526732.html",
     "https://www.bbc.com/bengali/articles/c64gg2lz2l4po?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/football/news/12040/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk"
+    "https://www.skysports.com/football/news/12040/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
+    "https://www.prothomalo.com/opinion/editorial/mwi5mwzz5x",
+    "https://www.cnn.com/2023/04/02/europe/sanna-marin-finland-elections-concedes-intl/index.html",
+    "https://www.nytimes.com/athletic/live-blogs/rams-vs-seahawks-live-score-updates-nfl-christmas-result/rcN4xg0iGoLo/"
   ],
   "indices": {
-    "national": 2,
-    "international": 1,
-    "sports": 0
+    "national": 1,
+    "international": 2,
+    "sports": 2
   }
 }
