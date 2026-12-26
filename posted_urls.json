@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
-    "https://sports.yahoo.com/college-football/articles/play-call-him-fired-fans-092349283.html",
-    "https://www.prothomalo.com/video/bangladesh/nykt6i0ixl",
     "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
     "https://www.skysports.com/cricket/news/12040/13620696/england-fast-bowler-josh-tongue-ruled-out-of-south-africa-tour-with-toe-injury",
     "https://www.bbc.com/bengali/articles/cx8dv5d17d2qo?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1568334.html?ex_cid=OTC-RSS",
     "https://www.prothomalo.com/entertainment/bollywood/183kdaly2p",
     "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-    "https://sports.yahoo.com/nfl/articles/steelers-receive-good-injury-news-103121004.html"
+    "https://sports.yahoo.com/nfl/articles/steelers-receive-good-injury-news-103121004.html",
+    "https://www.bbc.co.uk/bengali/live/cmpww2kdqv8zt?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/football/ipswich-town-vs-brentford/live/559610"
   ],
   "indices": {
-    "national": 1,
-    "international": 5,
-    "sports": 5
+    "national": 2,
+    "international": 1,
+    "sports": 0
   }
 }
