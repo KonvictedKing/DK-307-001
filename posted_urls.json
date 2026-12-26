@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-    "https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS",
-    "https://www.bbc.co.uk/bengali/live/cm7427p17yd7t?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
     "https://sports.yahoo.com/college-football/articles/play-call-him-fired-fans-092349283.html",
     "https://www.prothomalo.com/video/bangladesh/nykt6i0ixl",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/rams-vs-seahawks-live-score-updates-nfl-christmas-result/rcN4xg0iGoLo/",
     "https://www.bbc.com/bengali/articles/cqn88gj1p2e3o?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-    "https://www.cricinfo.com/ci/content/story/1568334.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1568334.html?ex_cid=OTC-RSS",
+    "https://www.prothomalo.com/entertainment/bollywood/183kdaly2p",
+    "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+    "https://sports.yahoo.com/nfl/articles/steelers-receive-good-injury-news-103121004.html"
   ],
   "indices": {
-    "national": 2,
-    "international": 3,
-    "sports": 3
+    "national": 1,
+    "international": 5,
+    "sports": 5
   }
 }
