@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/videos/politics/2023/04/02/john-fetterman-depression-downward-spiral-acostanr-sot-vpx.cnn",
-    "https://www.nytimes.com/athletic/live-blogs/ucla-vs-indiana-live-score-updates-big-10-championship-game-result/h5Cb5PbdDrva/",
-    "https://www.prothomalo.com/entertainment/ott/45e3t2j9zs",
     "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
     "https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS",
     "https://www.bbc.co.uk/bengali/live/cm7427p17yd7t?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/football/news/12040/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
     "https://www.prothomalo.com/opinion/editorial/mwi5mwzz5x",
     "https://www.cnn.com/2023/04/02/europe/sanna-marin-finland-elections-concedes-intl/index.html",
-    "https://www.nytimes.com/athletic/live-blogs/rams-vs-seahawks-live-score-updates-nfl-christmas-result/rcN4xg0iGoLo/"
+    "https://www.nytimes.com/athletic/live-blogs/rams-vs-seahawks-live-score-updates-nfl-christmas-result/rcN4xg0iGoLo/",
+    "https://www.bbc.com/bengali/articles/cqn88gj1p2e3o?at_medium=RSS&at_campaign=rss",
+    "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+    "https://www.cricinfo.com/ci/content/story/1568334.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 1,
-    "international": 2,
-    "sports": 2
+    "national": 2,
+    "international": 3,
+    "sports": 3
   }
 }
