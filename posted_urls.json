@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
-    "https://www.cricinfo.com/ci/content/story/1565882.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/c9gkl2r543vgo?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
     "https://sports.yahoo.com/horse-racing/articles/nyra-handicapper-serling-stepping-away-003845680.html",
     "https://www.prothomalo.com/sports/bzue3cyhk5",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/nba-christmas-day-games-schedule-scores-knicks-spurs-heat-celtics-76ers-lakers-thunder-timberwolves-nuggets-warriors/q59CFAVcmiV3/",
     "https://www.bbc.com/bengali/articles/cqdjjg74z7p3o?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-    "https://www.cricinfo.com/ci/content/story/1568384.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1568384.html?ex_cid=OTC-RSS",
+    "https://www.prothomalo.com/bangladesh/crime/z4rmcuw9mh",
+    "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+    "https://sports.yahoo.com/college-football/articles/conner-weigmans-legacy-uh-goes-202614218.html"
   ],
   "indices": {
-    "national": 2,
-    "international": 3,
-    "sports": 3
+    "national": 1,
+    "international": 5,
+    "sports": 5
   }
 }
