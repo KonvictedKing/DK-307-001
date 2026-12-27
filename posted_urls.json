@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
-    "https://sports.yahoo.com/mens-college-basketball/articles/good-times-create-weak-men-231500498.html",
-    "https://www.prothomalo.com/bangladesh/district/kn9kg3xu09",
     "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
     "https://www.skysports.com/nfl/news/12040/13621370/jalen-hurts-making-positive-progress-in-blood-clots-recovery-according-to-agent-of-philadelphia-eagles-quarterback",
     "https://www.bbc.com/bengali/articles/cqn0d8k1y681o?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1568414.html?ex_cid=OTC-RSS",
     "https://www.prothomalo.com/bangladesh/capital/nsit0od07b",
     "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
-    "https://sports.yahoo.com/womens-college-basketball/articles/shafali-verma-shines-india-defeat-062600460.html"
+    "https://sports.yahoo.com/womens-college-basketball/articles/shafali-verma-shines-india-defeat-062600460.html",
+    "https://www.bbc.co.uk/bengali/live/c85yye3wr2klt?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/cricket/live-blog/12040/13627769/south-africa-vs-england-second-test-day-two-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion"
   ],
   "indices": {
-    "national": 1,
-    "international": 5,
-    "sports": 5
+    "national": 2,
+    "international": 1,
+    "sports": 0
   }
 }
