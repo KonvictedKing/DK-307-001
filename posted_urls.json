@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
-    "https://www.cricinfo.com/ci/content/story/1566058.html?ex_cid=OTC-RSS",
-    "https://www.bbc.co.uk/bengali/live/c61wr27vdjlxt?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss",
     "https://sports.yahoo.com/f1/articles/alonso-cites-two-titles-while-205000738.html",
     "https://www.prothomalo.com/sports/gs2zxjmn4b",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/7890562/2026/12/27/caleb-wilson-bulls-return-loss-pistons/",
     "https://www.bbc.com/bengali/articles/cq36600gdj90o?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
-    "https://www.cricinfo.com/ci/content/story/1568522.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1568522.html?ex_cid=OTC-RSS",
+    "https://www.prothomalo.com/bangladesh/crime/gcs4iy8xgp",
+    "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+    "https://sports.yahoo.com/nfl/articles/og-damien-lewis-leaves-cart-190825856.html"
   ],
   "indices": {
-    "national": 2,
-    "international": 3,
-    "sports": 3
+    "national": 1,
+    "international": 5,
+    "sports": 5
   }
 }
