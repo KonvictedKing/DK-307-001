@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
-    "https://www.cricinfo.com/ci/content/story/1565946.html?ex_cid=OTC-RSS",
-    "https://www.bbc.co.uk/bengali/live/cqwy038dn6n0t?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
     "https://sports.yahoo.com/mens-college-basketball/articles/good-times-create-weak-men-231500498.html",
     "https://www.prothomalo.com/bangladesh/district/kn9kg3xu09",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/7890019/2026/12/26/world-juniors-canada-nickelback-goal-song/",
     "https://www.bbc.com/bengali/articles/c9p88n1342zlo?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-    "https://www.cricinfo.com/ci/content/story/1568414.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1568414.html?ex_cid=OTC-RSS",
+    "https://www.prothomalo.com/bangladesh/capital/nsit0od07b",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
+    "https://sports.yahoo.com/womens-college-basketball/articles/shafali-verma-shines-india-defeat-062600460.html"
   ],
   "indices": {
-    "national": 2,
-    "international": 3,
-    "sports": 3
+    "national": 1,
+    "international": 5,
+    "sports": 5
   }
 }
