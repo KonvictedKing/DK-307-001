@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/snooker/news/12040/13620950/masters-2027-snooker-ronnie-osullivan-drawn-against-defending-champion-kyren-wilson-in-first-round",
-    "https://www.bbc.com/bengali/articles/cq8j4x44lmp1o?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/style/article/beauty-skincare-climate/index.html",
     "https://www.nytimes.com/athletic/7844295/2026/12/07/how-to-watch-nfl-week-14-2026-tv-streaming/",
     "https://www.prothomalo.com/video/international/g3jv5qokii",
@@ -349,11 +346,14 @@
     "https://sports.yahoo.com/college-football/articles/conner-weigmans-legacy-uh-goes-202614218.html",
     "https://www.bbc.com/bengali/articles/cm62270lx5gjo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/football/live-blog/12040/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+    "https://www.skysports.com/football/live-blog/12040/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+    "https://www.prothomalo.com/bangladesh/h26l88ftq9",
+    "https://cnn.it/40OSomK",
+    "https://www.nytimes.com/athletic/7890019/2026/12/26/world-juniors-canada-nickelback-goal-song/"
   ],
   "indices": {
-    "national": 2,
-    "international": 1,
-    "sports": 0
+    "national": 1,
+    "international": 2,
+    "sports": 2
   }
 }
