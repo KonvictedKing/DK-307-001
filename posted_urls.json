@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss",
-    "https://sports.yahoo.com/f1/articles/alonso-cites-two-titles-while-205000738.html",
-    "https://www.prothomalo.com/sports/gs2zxjmn4b",
     "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
     "https://www.skysports.com/tennis/news/12040/13621708/emma-raducanu-takes-protected-ranking-for-2027-australian-open-as-she-bids-to-return-from-injury",
     "https://www.bbc.com/bengali/articles/cr3eg2473w98o?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1568522.html?ex_cid=OTC-RSS",
     "https://www.prothomalo.com/bangladesh/crime/gcs4iy8xgp",
     "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
-    "https://sports.yahoo.com/nfl/articles/og-damien-lewis-leaves-cart-190825856.html"
+    "https://sports.yahoo.com/nfl/articles/og-damien-lewis-leaves-cart-190825856.html",
+    "https://www.bbc.com/bengali/articles/cm9883l9203ko?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/darts/live-blog/12040/13627281/world-darts-championship-rob-cross-beau-greaves-and-luke-littler-in-third-round-action-at-alexandra-palace"
   ],
   "indices": {
-    "national": 1,
-    "international": 5,
-    "sports": 5
+    "national": 2,
+    "international": 1,
+    "sports": 0
   }
 }
