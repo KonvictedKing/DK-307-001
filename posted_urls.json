@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
-    "https://www.cricinfo.com/ci/content/story/1566431.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/c6m2l1pg08ldo?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss",
     "https://sports.yahoo.com/nba/articles/warriors-draymond-green-scratch-game-044230932.html",
     "https://www.prothomalo.com/video/entertainment/q85y7jq984",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/7892757/2026/12/28/edmonton-oilers-stats-players-2026/",
     "https://www.bbc.com/bengali/articles/cklyynj78n4go?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-    "https://www.cricinfo.com/ci/content/story/1568687.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1568687.html?ex_cid=OTC-RSS",
+    "https://www.prothomalo.com/world/8hffuras01",
+    "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+    "https://sports.yahoo.com/college-football/articles/uh-history-alamo-bowl-win-230124149.html"
   ],
   "indices": {
-    "national": 2,
-    "international": 3,
-    "sports": 3
+    "national": 1,
+    "international": 5,
+    "sports": 5
   }
 }
