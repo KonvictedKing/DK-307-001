@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/football/news/12040/13622142/arsenal-2-4-real-madrid-jose-mourinho-says-his-team-exploited-arsenals-dna-as-jude-bellingham-praises-manager-masterclass",
-    "https://www.bbc.co.uk/bengali/live/cm04wyz54w47t?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/2023/04/03/investing/premarket-stocks-trading/index.html",
     "https://www.nytimes.com/athletic/7851193/2026/12/10/fantasy-hockey-trends-week-12-evangelista-edvinsson/",
     "https://www.prothomalo.com/sports/cricket/brxlzih69m",
@@ -349,11 +346,14 @@
     "https://sports.yahoo.com/nhl/articles/islanders-2-senators-1-varlamov-031607910.html",
     "https://www.bbc.com/bengali/articles/c6eqq9px041zo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/cricket/live-blog/12040/13627989/south-africa-vs-england-second-test-day-three-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion"
+    "https://www.skysports.com/cricket/live-blog/12040/13627989/south-africa-vs-england-second-test-day-three-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+    "https://www.prothomalo.com/education/study/tmh7cgi7gh",
+    "https://www.cnn.com/videos/world/2023/04/03/man-throws-yogurt-on-women-iran-president-raisi-hijab-is-law-nada-bashir-ovn-intl-ldn-vpx.cnn",
+    "https://www.nytimes.com/athletic/7892757/2026/12/28/edmonton-oilers-stats-players-2026/"
   ],
   "indices": {
-    "national": 2,
-    "international": 1,
-    "sports": 0
+    "national": 1,
+    "international": 2,
+    "sports": 2
   }
 }
