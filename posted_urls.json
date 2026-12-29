@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/2023/04/03/middleeast/israel-protests-military-veterans-intl-cmd/index.html",
-    "https://www.nytimes.com/athletic/live-blogs/fury-vs-joshua-live-updates-fight-results-time-netflix/eIIM601XGzhJ/",
-    "https://www.kishoralo.com/feature/p5powh1fl5",
     "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
     "https://www.cricinfo.com/ci/content/story/1566613.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/cq62p90nd7xno?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/snooker/news/12040/13628201/ronnie-osullivan-beaten-by-joe-perry-in-thrilling-british-seniors-open-snooker-final",
     "https://www.prothomalo.com/opinion/column/tq5fgjr1cn",
     "https://www.cnn.com/2023/04/03/investing/premarket-stocks-trading/index.html",
-    "https://www.nytimes.com/athletic/live-blogs/giants-vs-lions-live-score-updates-nfl-mnf-result/mBi79rbQxMp9/"
+    "https://www.nytimes.com/athletic/live-blogs/giants-vs-lions-live-score-updates-nfl-mnf-result/mBi79rbQxMp9/",
+    "https://www.bbc.co.uk/bengali/live/c60qq112gww9t?at_medium=RSS&at_campaign=rss",
+    "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
+    "https://www.cricinfo.com/ci/content/story/1568738.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 1,
-    "international": 2,
-    "sports": 2
+    "national": 2,
+    "international": 3,
+    "sports": 3
   }
 }
