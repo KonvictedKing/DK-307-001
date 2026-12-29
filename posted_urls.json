@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss",
-    "https://sports.yahoo.com/mens-college-basketball/articles/siena-mens-basketball-seeks-2nd-120000060.html",
-    "https://www.tbsnews.net/economy/bazaar/commodities-continue-be-dearer-328855",
     "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
     "https://www.skysports.com/football/falkirk-vs-aberdeen/report/558437",
     "https://www.prothomalo.com/bangladesh/district/52bvwfx04l",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1568738.html?ex_cid=OTC-RSS",
     "https://www.prothomalo.com/bangladesh/district/fxxzqrc6mc",
     "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
-    "https://sports.yahoo.com/nfl/articles/happened-ryan-leaf-story-time-135207718.html"
+    "https://sports.yahoo.com/nfl/articles/happened-ryan-leaf-story-time-135207718.html",
+    "https://www.bbc.com/bengali/articles/cq7778nrj60go?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/darts/news/12040/13628301/world-darts-championship-stephen-bunting-dominates-raymond-van-barneveld-as-dave-chisnall-and-cam-crabtree-both-win"
   ],
   "indices": {
-    "national": 1,
-    "international": 5,
-    "sports": 5
+    "national": 2,
+    "international": 1,
+    "sports": 0
   }
 }
