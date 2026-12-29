@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
-    "https://www.cricinfo.com/ci/content/story/1566613.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/cq62p90nd7xno?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss",
     "https://sports.yahoo.com/mens-college-basketball/articles/siena-mens-basketball-seeks-2nd-120000060.html",
     "https://www.tbsnews.net/economy/bazaar/commodities-continue-be-dearer-328855",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/giants-vs-lions-live-score-updates-nfl-mnf-result/mBi79rbQxMp9/",
     "https://www.bbc.co.uk/bengali/live/c60qq112gww9t?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
-    "https://www.cricinfo.com/ci/content/story/1568738.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1568738.html?ex_cid=OTC-RSS",
+    "https://www.prothomalo.com/bangladesh/district/fxxzqrc6mc",
+    "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
+    "https://sports.yahoo.com/nfl/articles/happened-ryan-leaf-story-time-135207718.html"
   ],
   "indices": {
-    "national": 2,
-    "international": 3,
-    "sports": 3
+    "national": 1,
+    "international": 5,
+    "sports": 5
   }
 }
