@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/2023/04/03/middleeast/kurdish-kingmaker-turkish-elections-mime-intl/index.html",
-    "https://www.nytimes.com/athletic/live-blogs/heisman-trophy-live-updates-results-predictions-finalists-speech/0TnO17X74XfR/",
-    "https://www.bbc.com/bengali/articles/c6evrm8kg4zvo?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
     "https://www.cricinfo.com/ci/content/story/1566812.html?ex_cid=OTC-RSS",
     "https://www.tbsnews.net/sports/mithun-mushfiqur-fifties-guide-tigers-win-warm",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/darts/news/12040/13628301/world-darts-championship-stephen-bunting-dominates-raymond-van-barneveld-as-dave-chisnall-and-cam-crabtree-both-win",
     "https://www.tbsnews.net/economy/bazaar/commodities-continue-be-dearer-328855",
     "https://www.cnn.com/2023/04/03/middleeast/israel-protests-military-veterans-intl-cmd/index.html",
-    "https://www.nytimes.com/athletic/live-blogs/everton-vs-manchester-city-live-updates-premier-league-score-result/BnQRrZXtqsRB/"
+    "https://www.nytimes.com/athletic/live-blogs/everton-vs-manchester-city-live-updates-premier-league-score-result/BnQRrZXtqsRB/",
+    "https://www.prothomalo.com/bangladesh/t1xl5gdzck",
+    "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+    "https://www.cricinfo.com/ci/content/story/1568806.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 0,
-    "international": 2,
-    "sports": 2
+    "national": 1,
+    "international": 3,
+    "sports": 3
   }
 }
