@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/darts/news/12040/13623473/world-darts-championship-gian-van-veen-and-gary-anderson-breeze-through-with-statement-wins-at-alexandra-palace",
-    "https://www.prothomalo.com/bangladesh/owx6o6g2se",
     "https://www.cnn.com/2023/04/03/investing/dogecoin-elon-musk-twitter/index.html",
     "https://www.nytimes.com/athletic/live-blogs/premier-league-news-reaction-live-updates/IEu1esvJw712/",
     "https://www.bbc.com/bengali/articles/c64gnj508n8eo?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://sports.yahoo.com/nba/articles/spurs-victor-wembanyama-green-light-014439209.html",
     "https://www.tbsnews.net/sports/mithun-mushfiqur-fifties-guide-tigers-win-warm",
     "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/darts/live-blog/12040/13627295/world-darts-championship-live-latest-scores-highlights-with-michael-van-gerwen-beau-greaves-and-luke-littler-in-action-at-alexandra-palace"
+    "https://www.skysports.com/darts/live-blog/12040/13627295/world-darts-championship-live-latest-scores-highlights-with-michael-van-gerwen-beau-greaves-and-luke-littler-in-action-at-alexandra-palace",
+    "https://www.prothomalo.com/photo/bangladesh/1y0rgluolj",
+    "https://www.cnn.com/2023/04/03/middleeast/kurdish-kingmaker-turkish-elections-mime-intl/index.html",
+    "https://www.nytimes.com/athletic/7898016/2026/12/30/steve-smith-australia-retirement-uncertainty/"
   ],
   "indices": {
-    "national": 0,
-    "international": 1,
-    "sports": 0
+    "national": 1,
+    "international": 2,
+    "sports": 2
   }
 }
