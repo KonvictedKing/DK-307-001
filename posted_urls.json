@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/2023/04/03/investing/dogecoin-elon-musk-twitter/index.html",
-    "https://www.nytimes.com/athletic/live-blogs/premier-league-news-reaction-live-updates/IEu1esvJw712/",
-    "https://www.bbc.com/bengali/articles/c64gnj508n8eo?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
     "https://www.cricinfo.com/ci/content/story/1566972.html?ex_cid=OTC-RSS",
     "https://www.tbsnews.net/sports/jesus-takes-centre-stage-brazil-win-copa-america",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/darts/live-blog/12040/13627295/world-darts-championship-live-latest-scores-highlights-with-michael-van-gerwen-beau-greaves-and-luke-littler-in-action-at-alexandra-palace",
     "https://www.prothomalo.com/photo/bangladesh/1y0rgluolj",
     "https://www.cnn.com/2023/04/03/middleeast/kurdish-kingmaker-turkish-elections-mime-intl/index.html",
-    "https://www.nytimes.com/athletic/7898016/2026/12/30/steve-smith-australia-retirement-uncertainty/"
+    "https://www.nytimes.com/athletic/7898016/2026/12/30/steve-smith-australia-retirement-uncertainty/",
+    "https://www.bbc.co.uk/bengali/live/c6x22gwen2vjt?at_medium=RSS&at_campaign=rss",
+    "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+    "https://www.cricinfo.com/ci/content/story/1568845.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 1,
-    "international": 2,
-    "sports": 2
+    "national": 2,
+    "international": 3,
+    "sports": 3
   }
 }
