@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://edition.cnn.com/webview/politics/live-news/trump-indictment-stormy-daniels-news-04-03-23/index.html",
-    "https://www.nytimes.com/athletic/live-blogs/nba-news-2026-scores-schedule-highlights/8sp43nAc6JqU/",
-    "https://www.prothomalo.com/technology/ud7p1t35sq",
     "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
     "https://www.cricinfo.com/ci/content/story/1566693.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/cm0ev0y5y97ro?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/football/fulham-vs-arsenal/live/559618",
     "https://www.tbsnews.net/sports/jesus-takes-centre-stage-brazil-win-copa-america",
     "https://www.cnn.com/2023/04/03/investing/dogecoin-elon-musk-twitter/index.html",
-    "https://www.nytimes.com/athletic/live-blogs/miami-vs-utah-live-updates-score-college-football-playoff-fiesta-bowl-result/D94yv49hWKq6/"
+    "https://www.nytimes.com/athletic/live-blogs/miami-vs-utah-live-updates-score-college-football-playoff-fiesta-bowl-result/D94yv49hWKq6/",
+    "https://www.prothomalo.com/bangladesh/district/tv1n4w4lah",
+    "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+    "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 0,
-    "international": 2,
-    "sports": 2
+    "national": 1,
+    "international": 3,
+    "sports": 3
   }
 }
