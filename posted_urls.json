@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
-    "https://sports.yahoo.com/nba/articles/celtics-best-team-east-now-145000749.html",
-    "https://www.tbsnews.net/sports/south-africa-and-pakistan-battle-survival",
     "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
     "https://www.skysports.com/darts/live-blog/12040/13623759/world-darts-championship-kevin-doets-josh-rock-raymond-van-barneveld-luke-humphries-all-in-first-round-action-at-alexandra-palace",
     "https://www.prothomalo.com/bangladesh/docgm4pps9",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/c6eqqrnxj2ddo?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
-    "https://sports.yahoo.com/nba/articles/3-takeaways-jazz-loss-knicks-062351435.html"
+    "https://sports.yahoo.com/nba/articles/3-takeaways-jazz-loss-knicks-062351435.html",
+    "https://www.prothomalo.com/politics/siimaante-naattkiiyytaa-bipde-aaoyyaamii-liig-krmiiraa",
+    "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/cricket/news/12040/13628607/england-in-south-africa-jofra-archer-out-liam-patterson-white-in-how-might-tourists-line-up-for-deciding-cape-town-test"
   ],
   "indices": {
-    "national": 2,
-    "international": 5,
-    "sports": 5
+    "national": 1,
+    "international": 1,
+    "sports": 0
   }
 }
