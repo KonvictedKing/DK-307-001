@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/darts/live-blog/12040/13623759/world-darts-championship-kevin-doets-josh-rock-raymond-van-barneveld-luke-humphries-all-in-first-round-action-at-alexandra-palace",
-    "https://www.prothomalo.com/bangladesh/docgm4pps9",
     "https://www.cnn.com/2023/04/03/opinions/pet-cemeteries-burying-animals-history-tourigny/index.html",
     "https://www.nytimes.com/athletic/live-blogs/liverpool-vs-bournemouth-live-updates-carabao-cup-score-result/pO2BsT6tiQsn/",
     "https://www.bbc.com/bengali/articles/crvg2972jl4eo?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://sports.yahoo.com/nba/articles/3-takeaways-jazz-loss-knicks-062351435.html",
     "https://www.prothomalo.com/politics/siimaante-naattkiiyytaa-bipde-aaoyyaamii-liig-krmiiraa",
     "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/cricket/news/12040/13628607/england-in-south-africa-jofra-archer-out-liam-patterson-white-in-how-might-tourists-line-up-for-deciding-cape-town-test"
+    "https://www.skysports.com/cricket/news/12040/13628607/england-in-south-africa-jofra-archer-out-liam-patterson-white-in-how-might-tourists-line-up-for-deciding-cape-town-test",
+    "https://www.bbc.co.uk/bengali/live/cm622xl2j9l4t?at_medium=RSS&at_campaign=rss",
+    "https://edition.cnn.com/webview/politics/live-news/trump-indictment-stormy-daniels-news-04-03-23/index.html",
+    "https://www.nytimes.com/athletic/live-blogs/minnesota-wild-results-season/y2Xyq3gsFEog/"
   ],
   "indices": {
-    "national": 1,
-    "international": 1,
-    "sports": 0
+    "national": 2,
+    "international": 2,
+    "sports": 2
   }
 }
