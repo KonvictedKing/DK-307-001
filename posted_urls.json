@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-    "https://www.cricinfo.com/ci/content/story/1566693.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/cm0ev0y5y97ro?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
     "https://sports.yahoo.com/nba/articles/celtics-best-team-east-now-145000749.html",
     "https://www.tbsnews.net/sports/south-africa-and-pakistan-battle-survival",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/miami-vs-utah-live-updates-score-college-football-playoff-fiesta-bowl-result/D94yv49hWKq6/",
     "https://www.prothomalo.com/bangladesh/district/tv1n4w4lah",
     "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
-    "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1568974.html?ex_cid=OTC-RSS",
+    "https://www.bbc.com/bengali/articles/c6eqqrnxj2ddo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
+    "https://sports.yahoo.com/nba/articles/3-takeaways-jazz-loss-knicks-062351435.html"
   ],
   "indices": {
-    "national": 1,
-    "international": 3,
-    "sports": 3
+    "national": 2,
+    "international": 5,
+    "sports": 5
   }
 }
