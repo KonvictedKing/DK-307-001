@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/videos/politics/2023/04/05/maggie-haberman-donald-trump-speech-indictment-reaction-sot-cnntm-vpx.cnn",
-    "https://www.nytimes.com/athletic/7868349/2026/12/17/16-stats-nhl-macklin-celebrini-sharks/",
-    "https://www.tbsnews.net/sports/shakib-believes-batting-no3-best-him",
     "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
     "https://www.cricinfo.com/ci/content/story/1567457.html?ex_cid=OTC-RSS",
     "https://www.prothomalo.com/video/bangladesh/8fejdz7r1l",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/racing/news/12040/13628954/billy-loughnane-incredible-champion-jockey-signs-off-record-breaking-2026-with-five-timer-at-lingfield-park",
     "https://www.tbsnews.net/sports/afghans-search-maiden-win-face-mighty-england",
     "https://www.cnn.com/2023/04/03/opinions/pet-cemeteries-burying-animals-history-tourigny/index.html",
-    "https://www.nytimes.com/athletic/live-blogs/ravens-vs-bengals-live-score-updates-nfl-new-years-eve-tnf-result/gipZM2u0OTL2/"
+    "https://www.nytimes.com/athletic/live-blogs/ravens-vs-bengals-live-score-updates-nfl-new-years-eve-tnf-result/gipZM2u0OTL2/",
+    "https://www.prothomalo.com/sports/e13msrju51",
+    "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+    "https://www.cricinfo.com/ci/content/story/1569990.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 0,
-    "international": 2,
-    "sports": 2
+    "national": 1,
+    "international": 3,
+    "sports": 3
   }
 }
