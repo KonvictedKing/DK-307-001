@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/football/news/12040/13624651/xxxx-paper-talk",
-    "https://www.bbc.co.uk/bengali/live/c8dx11n0qxxwt?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/videos/politics/2023/04/05/maggie-haberman-donald-trump-speech-indictment-reaction-sot-cnntm-vpx.cnn",
     "https://www.nytimes.com/athletic/7868349/2026/12/17/16-stats-nhl-macklin-celebrini-sharks/",
     "https://www.tbsnews.net/sports/shakib-believes-batting-no3-best-him",
@@ -349,11 +346,14 @@
     "https://sports.yahoo.com/nba/breaking-news/article/warriors-g-brandin-podziemski-will-reportedly-miss-at-least-two-weeks-due-to-oblique-strain-215209399.html",
     "https://www.bbc.com/bengali/articles/cqkggxzlnr86o?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-    "https://www.skysports.com/racing/news/12040/13628954/billy-loughnane-incredible-champion-jockey-signs-off-record-breaking-2026-with-five-timer-at-lingfield-park"
+    "https://www.skysports.com/racing/news/12040/13628954/billy-loughnane-incredible-champion-jockey-signs-off-record-breaking-2026-with-five-timer-at-lingfield-park",
+    "https://www.tbsnews.net/sports/afghans-search-maiden-win-face-mighty-england",
+    "https://www.cnn.com/2023/04/03/opinions/pet-cemeteries-burying-animals-history-tourigny/index.html",
+    "https://www.nytimes.com/athletic/live-blogs/ravens-vs-bengals-live-score-updates-nfl-new-years-eve-tnf-result/gipZM2u0OTL2/"
   ],
   "indices": {
-    "national": 2,
-    "international": 1,
-    "sports": 0
+    "national": 0,
+    "international": 2,
+    "sports": 2
   }
 }
