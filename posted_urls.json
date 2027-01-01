@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/2023/04/03/tech/china-micron-probe-us-chip-war-intl-hnk/index.html",
-    "https://www.nytimes.com/athletic/7871190/2026/12/17/boise-state-vs-texas-stream-how-to-watch-dec-19/",
-    "https://www.prothomalo.com/bangladesh/capital/liyoqbx5eq",
     "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
     "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS",
     "https://www.bbc.com/bengali/articles/cwdd11e24nd3o?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/rugby-union/news/12040/13629058/england-to-host-ireland-france-and-italy-at-twickenhams-allianz-stadium-this-year-ahead-of-2027-rugby-world-cup",
     "https://www.prothomalo.com/sports/football/ogxex8j9g2",
     "https://www.cnn.com/videos/politics/2023/04/05/maggie-haberman-donald-trump-speech-indictment-reaction-sot-cnntm-vpx.cnn",
-    "https://www.nytimes.com/athletic/live-blogs/iowa-vs-notre-dame-live-updates-score-college-football-playoff-cotton-bowl-result/GhBIyDwHmyUF/"
+    "https://www.nytimes.com/athletic/live-blogs/iowa-vs-notre-dame-live-updates-score-college-football-playoff-cotton-bowl-result/GhBIyDwHmyUF/",
+    "https://www.bbc.com/bengali/articles/crwyy67lde4do?at_medium=RSS&at_campaign=rss",
+    "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+    "https://www.cricinfo.com/ci/content/story/1570034.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 1,
-    "international": 2,
-    "sports": 2
+    "national": 2,
+    "international": 3,
+    "sports": 3
   }
 }
