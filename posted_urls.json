@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
-    "https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS",
-    "https://www.tbsnews.net/sports/rohit-ton-guides-india-seventh-straight-wc-win-over-pakistan",
     "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
     "https://sports.yahoo.com/nfl/articles/tom-pelissero-says-hes-told-142200960.html",
     "https://www.prothomalo.com/bangladesh/yjzlg7wlhn",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/7902972/2027/01/02/everton-david-moyes-fans-leeds/",
     "https://www.tbsnews.net/sports/sarfaraz-blames-another-batting-collapse-loss",
     "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
-    "https://www.cricinfo.com/ci/content/story/1570054.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1570054.html?ex_cid=OTC-RSS",
+    "https://www.prothomalo.com/video/bangladesh/l7lkhvzyh7",
+    "https://www.aljazeera.com/video/newsfeed/2027/1/2/falling-iranian-missile-debris-kills-several-across-the-middle-east?traffic_source=rss",
+    "https://sports.yahoo.com/mens-college-basketball/articles/where-watch-usc-indiana-basketball-151601319.html"
   ],
   "indices": {
-    "national": 0,
-    "international": 3,
-    "sports": 3
+    "national": 1,
+    "international": 5,
+    "sports": 5
   }
 }
