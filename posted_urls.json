@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
-    "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS",
-    "https://www.bbc.com/bengali/articles/cwdd11e24nd3o?at_medium=RSS&at_campaign=rss",
     "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
     "https://sports.yahoo.com/fantasy/article/week-15-yahoo-fantasy-x-arena-club-slab-packs-playoffs-are-here-chase-josh-allen-caleb-williams-and-chris-olave-010129312.html",
     "https://www.tbsnews.net/sports/sarfaraz-blames-another-batting-collapse-loss",
@@ -349,11 +346,14 @@
     "https://www.nytimes.com/athletic/live-blogs/iowa-vs-notre-dame-live-updates-score-college-football-playoff-cotton-bowl-result/GhBIyDwHmyUF/",
     "https://www.bbc.com/bengali/articles/crwyy67lde4do?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
-    "https://www.cricinfo.com/ci/content/story/1570034.html?ex_cid=OTC-RSS"
+    "https://www.cricinfo.com/ci/content/story/1570034.html?ex_cid=OTC-RSS",
+    "https://www.tbsnews.net/sports/ruman-becomes-first-bangladeshi-archer-win-world-cup-medal",
+    "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+    "https://sports.yahoo.com/college-football/articles/no-1-georgia-no-8-192814432.html"
   ],
   "indices": {
-    "national": 2,
-    "international": 3,
-    "sports": 3
+    "national": 0,
+    "international": 5,
+    "sports": 5
   }
 }
