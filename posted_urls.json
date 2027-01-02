@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
-    "https://sports.yahoo.com/nfl/articles/tom-pelissero-says-hes-told-142200960.html",
-    "https://www.prothomalo.com/bangladesh/yjzlg7wlhn",
     "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
     "https://www.skysports.com/cricket/news/12040/13625317/england-build-massive-lead-over-south-africa-as-pace-attack-fires-on-day-two-of-first-test-in-johannesburg",
     "https://www.bbc.com/bengali/articles/cmkgkkkkpnkvo?at_medium=RSS&at_campaign=rss",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1570054.html?ex_cid=OTC-RSS",
     "https://www.prothomalo.com/video/bangladesh/l7lkhvzyh7",
     "https://www.aljazeera.com/video/newsfeed/2027/1/2/falling-iranian-missile-debris-kills-several-across-the-middle-east?traffic_source=rss",
-    "https://sports.yahoo.com/mens-college-basketball/articles/where-watch-usc-indiana-basketball-151601319.html"
+    "https://sports.yahoo.com/mens-college-basketball/articles/where-watch-usc-indiana-basketball-151601319.html",
+    "https://www.bbc.co.uk/bengali/live/cwe8814zym08t?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/football/brentford-vs-crystal-palace/live/559626"
   ],
   "indices": {
-    "national": 1,
-    "international": 5,
-    "sports": 5
+    "national": 2,
+    "international": 1,
+    "sports": 0
   }
 }
