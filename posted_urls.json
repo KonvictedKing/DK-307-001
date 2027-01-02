@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.cnn.com/collections/intl-trump-040223/",
-    "https://www.nytimes.com/athletic/7868443/2026/12/18/weekly-mens-football-news-quiz-messis-mvps-masked-celebrations-most-injured-team/",
-    "https://www.bbc.com/bengali/articles/c62e88mky40no?at_medium=RSS&at_campaign=rss",
     "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
     "https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS",
     "https://www.tbsnews.net/sports/rohit-ton-guides-india-seventh-straight-wc-win-over-pakistan",
@@ -349,11 +346,14 @@
     "https://www.skysports.com/darts/news/12040/13629252/luke-littler-reveals-doubts-over-premier-league-darts-2027-participation-after-reaching-world-championship-semi-finals",
     "https://www.bbc.com/bengali/articles/c6m223l83173o?at_medium=RSS&at_campaign=rss",
     "https://www.cnn.com/2023/04/03/tech/china-micron-probe-us-chip-war-intl-hnk/index.html",
-    "https://www.nytimes.com/athletic/7902972/2027/01/02/everton-david-moyes-fans-leeds/"
+    "https://www.nytimes.com/athletic/7902972/2027/01/02/everton-david-moyes-fans-leeds/",
+    "https://www.tbsnews.net/sports/sarfaraz-blames-another-batting-collapse-loss",
+    "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+    "https://www.cricinfo.com/ci/content/story/1570054.html?ex_cid=OTC-RSS"
   ],
   "indices": {
-    "national": 2,
-    "international": 2,
-    "sports": 2
+    "national": 0,
+    "international": 3,
+    "sports": 3
   }
 }
