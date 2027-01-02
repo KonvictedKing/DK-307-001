@@ -1,8 +1,5 @@
 {
   "posted_urls": [
-    "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
-    "https://sports.yahoo.com/fantasy/article/week-15-yahoo-fantasy-x-arena-club-slab-packs-playoffs-are-here-chase-josh-allen-caleb-williams-and-chris-olave-010129312.html",
-    "https://www.tbsnews.net/sports/sarfaraz-blames-another-batting-collapse-loss",
     "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
     "https://www.skysports.com/football/news/12040/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
     "https://www.prothomalo.com/bangladesh/district/pton0up7ba",
@@ -349,11 +346,14 @@
     "https://www.cricinfo.com/ci/content/story/1570034.html?ex_cid=OTC-RSS",
     "https://www.tbsnews.net/sports/ruman-becomes-first-bangladeshi-archer-win-world-cup-medal",
     "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-    "https://sports.yahoo.com/college-football/articles/no-1-georgia-no-8-192814432.html"
+    "https://sports.yahoo.com/college-football/articles/no-1-georgia-no-8-192814432.html",
+    "https://www.prothomalo.com/world/middle-east/owcuggg8o1",
+    "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/darts/news/12040/13629252/luke-littler-reveals-doubts-over-premier-league-darts-2027-participation-after-reaching-world-championship-semi-finals"
   ],
   "indices": {
-    "national": 0,
-    "international": 5,
-    "sports": 5
+    "national": 1,
+    "international": 1,
+    "sports": 0
   }
 }
